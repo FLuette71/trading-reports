@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Findings</title>
+<style>
+body{font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;background:#0f1115;color:#e6e6e6}
+main{max-width:860px;margin:0 auto;padding:24px 18px 60px}
+a{color:#7ab7ff}h1,h2,h3{line-height:1.25}h2{border-bottom:1px solid #2a2f3a;padding-bottom:4px;margin-top:2em}
+table{border-collapse:collapse;display:block;overflow-x:auto}td,th{border:1px solid #2a2f3a;padding:4px 8px}
+code{background:#1b1f27;padding:1px 4px;border-radius:4px}pre{background:#1b1f27;padding:10px;overflow-x:auto}
+.back{font-size:14px}
+</style></head><body><main>
+<p class="back"><a href="index.html">← all reports</a></p>
+<div id="doc">loading …</div>
+<noscript><p>JavaScript is off: <a href="FINDINGS.md">read FINDINGS.md as text</a>.</p></noscript>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+<script>
+fetch("FINDINGS.md?v=202612220406").then(r => r.text()).then(t => {
+  document.getElementById("doc").innerHTML = window.marked ? marked.parse(t) : "<pre>" + t.replace(/</g, "&lt;") + "</pre>";
+});
+</script>
+</body></html>

@@ -1,0 +1,227 @@
+// FL Sequential 9/13 Exhaustion - grade blocks, generated 2026-12-22
+
+// BTC findings 2016-01-01 - 2026-12-22 (bitstamp), run_stats.py sequential --grades
+BTC_GRADES = "D|B9P|S|BTC D buy 9 perfected: major 12% (2.6x), swing 59% (3.3x), n=28, 30d win 52% vs 57%, before/in/after 0/3/0;" +
+     "D|B13|X|BTC D buy 13: major 22% (4.9x), swing 44% (2.5x), n=9, 30d win 44% vs 57%, before/in/after 2/0/0;" +
+     "D|S9P|W|BTC D sell 9 perfected: major 7% (1.5x), swing 23% (1.3x), n=57, 30d win 26% vs 43%, before/in/after 1/1/2;" +
+     "D|S13|W|BTC D sell 13: major 0% (0.0x), swing 11% (0.6x), n=19, 30d win 21% vs 43%;" +
+     "3D|B9P|S|BTC 3D buy 9 perfected: major 40% (7.9x), swing 80% (4.0x), n=11, 30d win 73% vs 57%, before/in/after 2/1/1;" +
+     "3D|B9|W|BTC 3D buy 9 plain: major 0% (0.0x), swing 20% (1.0x), n=5, 30d win 40% vs 57%;" +
+     "3D|S9P|W|BTC 3D sell 9 perfected: major 10% (1.9x), swing 38% (1.9x), n=21, 30d win 38% vs 43%, before/in/after 1/0/1;" +
+     "3D|S9|S|BTC 3D sell 9 plain: major 17% (3.3x), swing 50% (2.5x), n=6, 30d win 50% vs 43%, before/in/after 1/0/0;" +
+     "3D|S13|W|BTC 3D sell 13: major 0% (0.0x), swing 29% (1.4x), n=7, 30d win 71% vs 43%;" +
+     "W|S9P|W|BTC W sell 9 perfected: major 0% (0.0x), swing 25% (1.0x), n=8, 30d win 25% vs 43%;" +
+     "W|S13|S|BTC W sell 13: major 20% (3.1x), swing 60% (2.4x), n=5, 30d win 60% vs 43%, before/in/after 1/0/0;" +
+     "4h|B9|T|BTC 4h buy 9 plain: major 16% (3.0x), swing 38% (2.0x), n=85, 30c win 59% vs 54%, before/in/after 8/0/6;" +
+     "4h|B13|T|BTC 4h buy 13: major 12% (2.2x), swing 42% (2.2x), n=50, 30c win 54% vs 54%, before/in/after 5/1/0;" +
+     "4h|S9|T|BTC 4h sell 9 plain: major 12% (2.3x), swing 29% (1.5x), n=121, 30c win 52% vs 46%, before/in/after 9/0/6;" +
+     "4h|S13|T|BTC 4h sell 13: major 15% (2.8x), swing 35% (1.8x), n=93, 30c win 46% vs 46%, before/in/after 10/3/1;" +
+     "2h|B9P|T|BTC 2h buy 9 perfected: major 17% (2.8x), swing 41% (2.2x), n=317, 30c win 51% vs 53%, before/in/after 41/6/7;" +
+     "2h|B13|T|BTC 2h buy 13: major 20% (3.4x), swing 40% (2.1x), n=114, 30c win 61% vs 53%, before/in/after 21/1/1;" +
+     "2h|S9|T|BTC 2h sell 9 plain: major 14% (2.4x), swing 40% (2.0x), n=192, 30c win 44% vs 47%, before/in/after 13/0/13;" +
+     "2h|S13|T|BTC 2h sell 13: major 14% (2.5x), swing 29% (1.5x), n=185, 30c win 48% vs 47%, before/in/after 21/4/1;" +
+     "1h|B9|T|BTC 1h buy 9 plain: major 12% (2.1x), swing 38% (2.0x), n=302, 30c win 54% vs 53%, before/in/after 18/0/19;" +
+     "1h|B13|T|BTC 1h buy 13: major 12% (2.0x), swing 30% (1.6x), n=228, 30c win 54% vs 53%, before/in/after 18/6/3;" +
+     "1h|S13|T|BTC 1h sell 13: major 13% (2.2x), swing 32% (1.7x), n=357, 30c win 48% vs 47%, before/in/after 35/6/7"
+
+// ETH findings 2017-08-17 - 2026-12-21 (binancev), run_stats.py sequential --grades
+ETH_GRADES = "D|B9P|S|ETH D buy 9 perfected: major 25% (4.7x), swing 44% (2.7x), n=25, 30d win 56% vs 52%, before/in/after 4/1/1;" +
+     "D|S9|S|ETH D sell 9 plain: major 25% (5.7x), swing 42% (2.7x), n=12, 30d win 42% vs 48%, before/in/after 2/0/1;" +
+     "D|S13|W|ETH D sell 13: major 0% (0.0x), swing 11% (0.7x), n=9, 30d win 44% vs 48%;" +
+     "3D|B9P|S|ETH 3D buy 9 perfected: major 57% (9.6x), swing 62% (3.4x), n=8, 30d win 62% vs 52%, before/in/after 2/1/1;" +
+     "3D|B9|X|ETH 3D buy 9 plain: major 20% (3.3x), swing 60% (3.2x), n=5, 30d win 20% vs 52%, before/in/after 0/0/1;" +
+     "3D|S9P|W|ETH 3D sell 9 perfected: major 0% (0.0x), swing 12% (0.7x), n=16, 30d win 38% vs 48%;" +
+     "3D|S9|W|ETH 3D sell 9 plain: major 0% (0.0x), swing 20% (1.2x), n=5, 30d win 20% vs 48%;" +
+     "3D|S13|W|ETH 3D sell 13: major 0% (0.0x), swing 0% (0.0x), n=6, 30d win 0% vs 48%;" +
+     "W|B9P|S|ETH W buy 9 perfected: major 40% (5.4x), swing 60% (2.6x), n=6, 30d win 40% vs 52%, before/in/after 0/2/0;" +
+     "W|S9P|S|ETH W sell 9 perfected: major 38% (6.1x), swing 62% (3.0x), n=8, 30d win 62% vs 48%, before/in/after 0/1/2;" +
+     "W|S9|W|ETH W sell 9 plain: major 0% (0.0x), swing 0% (0.0x), n=4, 30d win 50% vs 48%;" +
+     "4h|B9P|T|ETH 4h buy 9 perfected: major 14% (2.5x), swing 42% (2.0x), n=150, 30c win 47% vs 52%, before/in/after 13/1/7;" +
+     "4h|B9|T|ETH 4h buy 9 plain: major 13% (2.3x), swing 42% (2.0x), n=76, 30c win 42% vs 52%, before/in/after 6/0/4;" +
+     "4h|B13|T|ETH 4h buy 13: major 16% (2.8x), swing 38% (1.8x), n=55, 30c win 55% vs 52%, before/in/after 7/2/0;" +
+     "4h|S13|T|ETH 4h sell 13: major 11% (2.2x), swing 23% (1.2x), n=71, 30c win 48% vs 48%, before/in/after 6/0/2;" +
+     "2h|B9P|T|ETH 2h buy 9 perfected: major 16% (2.7x), swing 43% (2.2x), n=322, 30c win 55% vs 52%, before/in/after 32/4/15;" +
+     "2h|B13|T|ETH 2h buy 13: major 14% (2.3x), swing 33% (1.7x), n=102, 30c win 54% vs 52%, before/in/after 8/5/1;" +
+     "2h|S13|T|ETH 2h sell 13: major 12% (2.1x), swing 30% (1.6x), n=150, 30c win 48% vs 48%, before/in/after 14/0/4;" +
+     "1h|B9P|T|ETH 1h buy 9 perfected: major 14% (2.2x), swing 36% (1.8x), n=603, 30c win 52% vs 51%, before/in/after 52/13/22;" +
+     "1h|B9|T|ETH 1h buy 9 plain: major 16% (2.5x), swing 44% (2.2x), n=312, 30c win 54% vs 51%, before/in/after 18/0/31;" +
+     "1h|B13|T|ETH 1h buy 13: major 15% (2.4x), swing 35% (1.8x), n=214, 30c win 56% vs 51%, before/in/after 21/8/4;" +
+     "1h|S9|T|ETH 1h sell 9 plain: major 12% (2.1x), swing 34% (1.8x), n=320, 30c win 51% vs 49%, before/in/after 22/0/17;" +
+     "1h|S13|T|ETH 1h sell 13: major 12% (2.0x), swing 32% (1.7x), n=266, 30c win 53% vs 49%, before/in/after 27/1/3"
+
+// SOL findings 2020-08-11 - 2026-12-21 (binancev), run_stats.py sequential --grades
+SOL_GRADES = "D|B9|S|SOL D buy 9 plain: major 18% (3.2x), swing 45% (2.5x), n=11, 30d win 45% vs 49%, before/in/after 1/0/1;" +
+     "D|B13|S|SOL D buy 13: major 38% (6.5x), swing 56% (3.1x), n=10, 30d win 67% vs 49%, before/in/after 2/1/0;" +
+     "D|S9P|S|SOL D sell 9 perfected: major 21% (3.6x), swing 40% (2.4x), n=25, 30d win 44% vs 51%, before/in/after 4/0/1;" +
+     "D|S9|S|SOL D sell 9 plain: major 17% (2.9x), swing 67% (4.0x), n=6, 30d win 83% vs 51%, before/in/after 0/0/1;" +
+     "3D|B9P|S|SOL 3D buy 9 perfected: major 22% (3.4x), swing 40% (2.0x), n=10, 30d win 50% vs 49%, before/in/after 0/0/2;" +
+     "3D|S9P|X|SOL 3D sell 9 perfected: major 33% (5.2x), swing 50% (2.6x), n=6, 30d win 50% vs 51%, before/in/after 0/0/2;" +
+     "3D|S13|X|SOL 3D sell 13: major 33% (5.2x), swing 33% (1.8x), n=6, 30d win 50% vs 51%, before/in/after 2/0/0;" +
+     "4h|B9P|T|SOL 4h buy 9 perfected: major 13% (2.3x), swing 37% (1.9x), n=126, 30c win 48% vs 49%, before/in/after 10/3/3;" +
+     "4h|B13|T|SOL 4h buy 13: major 13% (2.3x), swing 40% (2.2x), n=47, 30c win 53% vs 49%, before/in/after 4/1/1;" +
+     "4h|S9|T|SOL 4h sell 9 plain: major 12% (2.2x), swing 32% (1.8x), n=42, 30c win 46% vs 50%, before/in/after 3/0/2;" +
+     "4h|S13|T|SOL 4h sell 13: major 14% (2.5x), swing 30% (1.7x), n=43, 30c win 42% vs 50%, before/in/after 6/0/0;" +
+     "2h|B9|T|SOL 2h buy 9 plain: major 17% (3.0x), swing 38% (2.0x), n=112, 30c win 52% vs 49%, before/in/after 7/0/12;" +
+     "2h|B13|T|SOL 2h buy 13: major 22% (3.8x), swing 34% (1.8x), n=79, 30c win 53% vs 49%, before/in/after 14/2/1;" +
+     "1h|B13|T|SOL 1h buy 13: major 16% (2.7x), swing 31% (1.6x), n=166, 30c win 49% vs 49%, before/in/after 22/4/1;" +
+     "1h|S13|T|SOL 1h sell 13: major 13% (2.3x), swing 31% (1.6x), n=152, 30c win 52% vs 51%, before/in/after 19/1/0"
+
+// XRP findings 2018-05-04 - 2026-12-21 (binancev), run_stats.py sequential --grades
+XRP_GRADES = "D|B9P|W|XRP D buy 9 perfected: major 5% (0.7x), swing 29% (1.3x), n=24, 30d win 33% vs 44%, before/in/after 1/0/0;" +
+     "D|S9|S|XRP D sell 9 plain: major 30% (3.8x), swing 50% (2.4x), n=10, 30d win 60% vs 56%, before/in/after 2/0/1;" +
+     "D|S13|S|XRP D sell 13: major 20% (2.5x), swing 60% (2.9x), n=5, 30d win 80% vs 56%, before/in/after 0/0/1;" +
+     "3D|B9P|S|XRP 3D buy 9 perfected: major 50% (7.1x), swing 73% (2.9x), n=11, 30d win 55% vs 44%, before/in/after 2/1/2;" +
+     "3D|B9|S|XRP 3D buy 9 plain: major 29% (4.0x), swing 71% (2.8x), n=7, 30d win 43% vs 44%, before/in/after 0/0/2;" +
+     "3D|S9P|S|XRP 3D sell 9 perfected: major 50% (5.7x), swing 75% (3.2x), n=8, 30d win 75% vs 56%, before/in/after 2/2/0;" +
+     "W|B9|W|XRP W buy 9 plain: major 0% (0.0x), swing 0% (0.0x), n=7, 30d win 71% vs 44%;" +
+     "4h|B9P|T|XRP 4h buy 9 perfected: major 14% (2.1x), swing 36% (1.7x), n=164, 30c win 46% vs 46%, before/in/after 16/3/4;" +
+     "4h|B9|T|XRP 4h buy 9 plain: major 14% (2.1x), swing 47% (2.3x), n=72, 30c win 44% vs 46%, before/in/after 4/0/6;" +
+     "4h|S9P|T|XRP 4h sell 9 perfected: major 13% (2.5x), swing 39% (2.1x), n=153, 30c win 52% vs 54%, before/in/after 15/1/4;" +
+     "4h|S9|T|XRP 4h sell 9 plain: major 16% (2.9x), swing 38% (2.0x), n=77, 30c win 71% vs 54%, before/in/after 3/0/9;" +
+     "4h|S13|T|XRP 4h sell 13: major 13% (2.4x), swing 23% (1.2x), n=39, 30c win 44% vs 54%, before/in/after 5/0/0;" +
+     "2h|B9|T|XRP 2h buy 9 plain: major 17% (2.6x), swing 51% (2.5x), n=145, 30c win 55% vs 47%, before/in/after 12/0/12;" +
+     "2h|B13|T|XRP 2h buy 13: major 17% (2.6x), swing 37% (1.8x), n=103, 30c win 56% vs 47%, before/in/after 10/3/4;" +
+     "2h|S9P|T|XRP 2h sell 9 perfected: major 13% (2.2x), swing 35% (1.8x), n=301, 30c win 49% vs 53%, before/in/after 31/5/2;" +
+     "2h|S9|T|XRP 2h sell 9 plain: major 20% (3.5x), swing 48% (2.5x), n=147, 30c win 54% vs 53%, before/in/after 17/0/13;" +
+     "1h|B9P|T|XRP 1h buy 9 perfected: major 15% (2.3x), swing 39% (1.9x), n=578, 30c win 55% vs 48%, before/in/after 51/15/20;" +
+     "1h|B13|T|XRP 1h buy 13: major 17% (2.5x), swing 39% (1.9x), n=230, 30c win 55% vs 48%, before/in/after 29/4/5;" +
+     "1h|S9P|T|XRP 1h sell 9 perfected: major 15% (2.4x), swing 37% (1.8x), n=568, 30c win 55% vs 52%, before/in/after 48/11/24;" +
+     "1h|S13|T|XRP 1h sell 13: major 12% (2.0x), swing 26% (1.3x), n=210, 30c win 52% vs 52%, before/in/after 22/1/3"
+
+// LINK findings 2019-01-16 - 2026-12-21 (binancev), run_stats.py sequential --grades
+LINK_GRADES = "D|B9P|S|LINK D buy 9 perfected: major 4% (0.6x), swing 50% (2.6x), n=26, 30d win 46% vs 52%, before/in/after 1/0/0;" +
+     "D|B9|X|LINK D buy 9 plain: major 33% (5.3x), swing 53% (2.8x), n=16, 30d win 53% vs 52%, before/in/after 3/0/2;" +
+     "D|B13|S|LINK D buy 13: major 33% (5.3x), swing 44% (2.3x), n=9, 30d win 67% vs 52%, before/in/after 3/0/0;" +
+     "D|S9P|S|LINK D sell 9 perfected: major 15% (2.4x), swing 46% (2.6x), n=26, 30d win 58% vs 48%, before/in/after 2/1/1;" +
+     "D|S9|W|LINK D sell 9 plain: major 15% (2.4x), swing 38% (2.1x), n=13, 30d win 31% vs 48%, before/in/after 1/0/1;" +
+     "3D|S9P|W|LINK 3D sell 9 perfected: major 0% (0.0x), swing 17% (0.8x), n=12, 30d win 42% vs 48%;" +
+     "W|B9P|S|LINK W buy 9 perfected: major 50% (5.6x), swing 50% (1.9x), n=5, 30d win 75% vs 52%, before/in/after 1/0/1;" +
+     "4h|B9|T|LINK 4h buy 9 plain: major 16% (2.5x), swing 44% (2.2x), n=71, 30c win 46% vs 50%, before/in/after 5/0/6;" +
+     "4h|B13|T|LINK 4h buy 13: major 14% (2.3x), swing 48% (2.4x), n=50, 30c win 62% vs 50%, before/in/after 6/1/0;" +
+     "4h|S9|T|LINK 4h sell 9 plain: major 17% (3.0x), swing 38% (1.9x), n=71, 30c win 56% vs 50%, before/in/after 7/0/5;" +
+     "2h|B9|T|LINK 2h buy 9 plain: major 13% (2.2x), swing 42% (2.1x), n=143, 30c win 52% vs 50%, before/in/after 8/0/10;" +
+     "2h|B13|T|LINK 2h buy 13: major 12% (2.0x), swing 34% (1.7x), n=119, 30c win 57% vs 50%, before/in/after 10/2/2;" +
+     "2h|S13|T|LINK 2h sell 13: major 12% (2.2x), swing 24% (1.3x), n=99, 30c win 52% vs 50%, before/in/after 7/2/3;" +
+     "1h|B13|T|LINK 1h buy 13: major 18% (3.0x), swing 34% (1.7x), n=189, 30c win 52% vs 50%, before/in/after 26/6/2;" +
+     "1h|S13|T|LINK 1h sell 13: major 14% (2.5x), swing 31% (1.6x), n=215, 30c win 56% vs 50%, before/in/after 27/2/2"
+
+// ADA findings 2018-04-17 - 2026-12-21 (binancev), run_stats.py sequential --grades
+ADA_GRADES = "D|S9P|W|ADA D sell 9 perfected: major 0% (0.0x), swing 30% (1.7x), n=20, 30d win 35% vs 57%;" +
+     "D|S9|S|ADA D sell 9 plain: major 33% (7.1x), swing 50% (2.8x), n=6, 30d win 67% vs 57%, before/in/after 0/0/2;" +
+     "D|S13|X|ADA D sell 13: major 29% (6.1x), swing 29% (1.6x), n=7, 30d win 43% vs 57%, before/in/after 1/0/1;" +
+     "3D|B9|W|ADA 3D buy 9 plain: major 0% (0.0x), swing 0% (0.0x), n=7, 30d win 29% vs 43%;" +
+     "3D|B13|S|ADA 3D buy 13: major 25% (3.9x), swing 50% (2.3x), n=8, 30d win 38% vs 43%, before/in/after 1/1/0;" +
+     "3D|S9P|W|ADA 3D sell 9 perfected: major 0% (0.0x), swing 18% (0.9x), n=11, 30d win 55% vs 57%;" +
+     "W|B9P|W|ADA W buy 9 perfected: major 0% (0.0x), swing 0% (0.0x), n=5, 30d win 50% vs 43%;" +
+     "W|B9|W|ADA W buy 9 plain: major 0% (0.0x), swing 17% (0.6x), n=6, 30d win 17% vs 43%;" +
+     "4h|B9|T|ADA 4h buy 9 plain: major 18% (2.8x), swing 36% (1.8x), n=80, 30c win 48% vs 46%, before/in/after 4/0/10;" +
+     "4h|B13|T|ADA 4h buy 13: major 23% (3.6x), swing 44% (2.2x), n=61, 30c win 51% vs 46%, before/in/after 12/1/1;" +
+     "4h|S9P|T|ADA 4h sell 9 perfected: major 16% (2.8x), swing 38% (2.1x), n=162, 30c win 56% vs 54%, before/in/after 14/3/8;" +
+     "4h|S13|T|ADA 4h sell 13: major 20% (3.6x), swing 33% (1.9x), n=45, 30c win 44% vs 54%, before/in/after 8/0/1;" +
+     "2h|B9P|T|ADA 2h buy 9 perfected: major 12% (2.1x), swing 40% (2.0x), n=350, 30c win 51% vs 48%, before/in/after 27/3/13;" +
+     "2h|B9|T|ADA 2h buy 9 plain: major 14% (2.3x), swing 40% (2.0x), n=144, 30c win 54% vs 48%, before/in/after 12/0/8;" +
+     "2h|B13|T|ADA 2h buy 13: major 14% (2.4x), swing 33% (1.7x), n=108, 30c win 45% vs 48%, before/in/after 11/2/2;" +
+     "2h|S9|T|ADA 2h sell 9 plain: major 19% (3.1x), swing 41% (2.2x), n=128, 30c win 57% vs 52%, before/in/after 15/0/9;" +
+     "2h|S13|T|ADA 2h sell 13: major 25% (4.1x), swing 36% (1.9x), n=92, 30c win 52% vs 52%, before/in/after 16/3/4;" +
+     "1h|S9|T|ADA 1h sell 9 plain: major 12% (2.2x), swing 33% (1.8x), n=248, 30c win 52% vs 52%, before/in/after 14/0/16;" +
+     "1h|S13|T|ADA 1h sell 13: major 14% (2.5x), swing 31% (1.7x), n=224, 30c win 54% vs 52%, before/in/after 25/3/4"
+
+// TAO findings 2024-04-11 - 2026-12-21 (binancev), run_stats.py sequential --grades
+TAO_GRADES = "D|B9|S|TAO D buy 9 plain: major 25% (3.5x), swing 25% (1.1x), n=4, 30d win 25% vs 40%, before/in/after 1/0/0;" +
+     "D|S9P|S|TAO D sell 9 perfected: major 33% (4.6x), swing 56% (3.0x), n=9, 30d win 78% vs 60%, before/in/after 2/0/1;" +
+     "4h|B9P|T|TAO 4h buy 9 perfected: major 14% (2.3x), swing 36% (1.9x), n=67, 30c win 49% vs 45%, before/in/after 9/0/0;" +
+     "4h|S9P|T|TAO 4h sell 9 perfected: major 13% (2.2x), swing 37% (2.1x), n=46, 30c win 48% vs 55%, before/in/after 5/1/0;" +
+     "4h|S9|T|TAO 4h sell 9 plain: major 18% (3.0x), swing 45% (2.6x), n=12, 30c win 55% vs 55%, before/in/after 1/0/1;" +
+     "2h|S9P|T|TAO 2h sell 9 perfected: major 14% (2.7x), swing 29% (1.7x), n=111, 30c win 52% vs 55%, before/in/after 11/2/2;" +
+     "2h|S9|T|TAO 2h sell 9 plain: major 16% (3.2x), swing 28% (1.6x), n=32, 30c win 53% vs 55%, before/in/after 3/0/2;" +
+     "2h|S13|T|TAO 2h sell 13: major 21% (4.1x), swing 33% (1.9x), n=24, 30c win 38% vs 55%, before/in/after 5/0/0;" +
+     "1h|B9|T|TAO 1h buy 9 plain: major 15% (2.4x), swing 30% (1.7x), n=88, 30c win 47% vs 46%, before/in/after 6/0/7;" +
+     "1h|S9P|T|TAO 1h sell 9 perfected: major 13% (2.3x), swing 37% (2.0x), n=213, 30c win 52% vs 54%, before/in/after 19/6/2;" +
+     "1h|S9|T|TAO 1h sell 9 plain: major 13% (2.3x), swing 32% (1.7x), n=77, 30c win 53% vs 54%, before/in/after 2/0/8"
+
+// SUI findings 2023-05-03 - 2026-12-21 (binancev), run_stats.py sequential --grades
+SUI_GRADES = "D|B13|W|SUI D buy 13: major 0% (0.0x), swing 25% (1.2x), n=4, 30d win 75% vs 44%;" +
+     "3D|B9P|S|SUI 3D buy 9 perfected: major 25% (2.8x), swing 60% (2.5x), n=5, 30d win 20% vs 44%, before/in/after 0/0/1;" +
+     "3D|S9P|W|SUI 3D sell 9 perfected: major 0% (0.0x), swing 25% (1.4x), n=4, 30d win 25% vs 56%;" +
+     "4h|B9|T|SUI 4h buy 9 plain: major 14% (2.2x), swing 31% (1.6x), n=36, 30c win 36% vs 44%, before/in/after 1/0/4;" +
+     "4h|B13|T|SUI 4h buy 13: major 19% (3.1x), swing 42% (2.1x), n=36, 30c win 47% vs 44%, before/in/after 5/0/2;" +
+     "4h|S9|T|SUI 4h sell 9 plain: major 12% (2.1x), swing 18% (1.0x), n=17, 30c win 59% vs 56%, before/in/after 2/0/0;" +
+     "4h|S13|T|SUI 4h sell 13: major 16% (2.8x), swing 37% (2.1x), n=19, 30c win 63% vs 56%, before/in/after 3/0/0;" +
+     "2h|B9|T|SUI 2h buy 9 plain: major 15% (2.6x), swing 38% (1.9x), n=65, 30c win 52% vs 46%, before/in/after 5/0/5;" +
+     "2h|S9|T|SUI 2h sell 9 plain: major 12% (2.3x), swing 29% (1.5x), n=51, 30c win 51% vs 54%, before/in/after 6/0/0;" +
+     "2h|S13|T|SUI 2h sell 13: major 17% (3.3x), swing 32% (1.7x), n=41, 30c win 49% vs 54%, before/in/after 5/0/2;" +
+     "1h|B13|T|SUI 1h buy 13: major 16% (2.6x), swing 30% (1.5x), n=105, 30c win 49% vs 47%, before/in/after 10/4/3;" +
+     "1h|S13|T|SUI 1h sell 13: major 14% (2.4x), swing 27% (1.4x), n=97, 30c win 52% vs 53%, before/in/after 11/1/1"
+
+// NEAR findings 2020-10-14 - 2026-12-21 (binancev), run_stats.py sequential --grades
+NEAR_GRADES = "D|B9P|S|NEAR D buy 9 perfected: major 22% (4.2x), swing 42% (2.4x), n=25, 30d win 50% vs 46%, before/in/after 5/0/0;" +
+     "D|B9|X|NEAR D buy 9 plain: major 29% (5.5x), swing 57% (3.3x), n=7, 30d win 43% vs 46%, before/in/after 1/0/1;" +
+     "D|S9P|X|NEAR D sell 9 perfected: major 18% (3.5x), swing 43% (2.5x), n=23, 30d win 43% vs 54%, before/in/after 3/0/1;" +
+     "D|S9|S|NEAR D sell 9 plain: major 0% (0.0x), swing 67% (3.9x), n=6, 30d win 67% vs 54%;" +
+     "3D|B9P|X|NEAR 3D buy 9 perfected: major 25% (4.3x), swing 50% (2.6x), n=9, 30d win 33% vs 46%, before/in/after 0/0/2;" +
+     "3D|S9P|X|NEAR 3D sell 9 perfected: major 20% (3.4x), swing 40% (2.1x), n=10, 30d win 60% vs 54%, before/in/after 2/0/0;" +
+     "W|S9P|S|NEAR W sell 9 perfected: major 25% (3.7x), swing 80% (3.4x), n=5, 30d win 80% vs 54%, before/in/after 0/0/1;" +
+     "4h|B9P|T|NEAR 4h buy 9 perfected: major 12% (2.2x), swing 41% (2.0x), n=139, 30c win 52% vs 48%, before/in/after 12/2/3;" +
+     "4h|B13|T|NEAR 4h buy 13: major 17% (3.0x), swing 37% (1.8x), n=43, 30c win 51% vs 48%, before/in/after 7/0/0;" +
+     "4h|S13|T|NEAR 4h sell 13: major 14% (2.5x), swing 33% (1.6x), n=36, 30c win 44% vs 51%, before/in/after 4/0/1;" +
+     "2h|B9|T|NEAR 2h buy 9 plain: major 15% (2.6x), swing 38% (1.9x), n=96, 30c win 54% vs 49%, before/in/after 9/0/5;" +
+     "2h|B13|T|NEAR 2h buy 13: major 15% (2.7x), swing 30% (1.5x), n=71, 30c win 58% vs 49%, before/in/after 6/3/2;" +
+     "2h|S9|T|NEAR 2h sell 9 plain: major 13% (2.2x), swing 30% (1.6x), n=77, 30c win 52% vs 51%, before/in/after 4/0/6;" +
+     "1h|B9|T|NEAR 1h buy 9 plain: major 14% (2.2x), swing 34% (1.8x), n=199, 30c win 50% vs 49%, before/in/after 9/0/18;" +
+     "1h|B13|T|NEAR 1h buy 13: major 13% (2.2x), swing 29% (1.5x), n=188, 30c win 45% vs 49%, before/in/after 14/8/3;" +
+     "1h|S13|T|NEAR 1h sell 13: major 16% (2.6x), swing 32% (1.7x), n=162, 30c win 51% vs 51%, before/in/after 21/2/2"
+
+// TIA findings 2023-10-31 - 2026-12-21 (binancev), run_stats.py sequential --grades
+TIA_GRADES = "D|B9P|S|TIA D buy 9 perfected: major 27% (3.5x), swing 62% (2.9x), n=17, 30d win 24% vs 36%, before/in/after 3/1/0;" +
+     "D|B13|S|TIA D buy 13: major 20% (2.6x), swing 60% (2.8x), n=5, 30d win 80% vs 36%, before/in/after 1/0/0;" +
+     "D|S9P|X|TIA D sell 9 perfected: major 14% (3.1x), swing 43% (2.5x), n=7, 30d win 57% vs 64%, before/in/after 1/0/0;" +
+     "3D|B13|W|TIA 3D buy 13: major 0% (0.0x), swing 0% (0.0x), n=4, 30d win 0% vs 36%;" +
+     "4h|B9P|T|TIA 4h buy 9 perfected: major 14% (2.4x), swing 36% (1.7x), n=77, 30c win 42% vs 43%, before/in/after 10/1/0;" +
+     "4h|B13|T|TIA 4h buy 13: major 19% (3.1x), swing 42% (2.1x), n=33, 30c win 39% vs 43%, before/in/after 5/1/0;" +
+     "4h|S9P|T|TIA 4h sell 9 perfected: major 21% (3.3x), swing 50% (2.6x), n=48, 30c win 60% vs 57%, before/in/after 6/2/2;" +
+     "4h|S9|T|TIA 4h sell 9 plain: major 17% (2.7x), swing 39% (2.0x), n=23, 30c win 61% vs 57%, before/in/after 1/0/3;" +
+     "4h|S13|T|TIA 4h sell 13: major 29% (4.5x), swing 50% (2.6x), n=14, 30c win 71% vs 57%, before/in/after 3/0/1;" +
+     "2h|B9|T|TIA 2h buy 9 plain: major 12% (2.1x), swing 26% (1.4x), n=50, 30c win 44% vs 44%, before/in/after 5/0/1;" +
+     "2h|B13|T|TIA 2h buy 13: major 20% (3.6x), swing 38% (2.0x), n=55, 30c win 47% vs 44%, before/in/after 8/0/3;" +
+     "2h|S9P|T|TIA 2h sell 9 perfected: major 13% (2.1x), swing 29% (1.6x), n=112, 30c win 48% vs 55%, before/in/after 10/3/1;" +
+     "2h|S13|T|TIA 2h sell 13: major 15% (2.4x), swing 21% (1.2x), n=34, 30c win 59% vs 55%, before/in/after 4/1/0;" +
+     "1h|B9|T|TIA 1h buy 9 plain: major 15% (2.3x), swing 33% (1.7x), n=91, 30c win 42% vs 46%, before/in/after 8/0/6;" +
+     "1h|B13|T|TIA 1h buy 13: major 19% (2.8x), swing 33% (1.7x), n=106, 30c win 50% vs 46%, before/in/after 14/4/2;" +
+     "1h|S9|T|TIA 1h sell 9 plain: major 14% (2.5x), swing 32% (1.8x), n=80, 30c win 52% vs 54%, before/in/after 5/0/6;" +
+     "1h|S13|T|TIA 1h sell 13: major 17% (3.0x), swing 31% (1.7x), n=61, 30c win 54% vs 54%, before/in/after 8/1/1"
+
+// FET findings 2019-02-28 - 2026-12-21 (binancev), run_stats.py sequential --grades
+FET_GRADES = "D|B9|S|FET D buy 9 plain: major 33% (4.8x), swing 62% (3.4x), n=13, 30d win 62% vs 43%, before/in/after 1/0/3;" +
+     "D|B13|S|FET D buy 13: major 17% (2.4x), swing 46% (2.5x), n=13, 30d win 46% vs 43%, before/in/after 1/0/1;" +
+     "D|S9|W|FET D sell 9 plain: major 0% (0.0x), swing 20% (1.3x), n=5, 30d win 20% vs 57%;" +
+     "D|S13|X|FET D sell 13: major 29% (5.5x), swing 43% (2.7x), n=7, 30d win 29% vs 57%, before/in/after 2/0/0;" +
+     "3D|S9P|W|FET 3D sell 9 perfected: major 14% (2.4x), swing 14% (0.8x), n=7, 30d win 29% vs 57%, before/in/after 1/0/0;" +
+     "W|B9P|X|FET W buy 9 perfected: major 33% (3.4x), swing 50% (2.0x), n=7, 30d win 33% vs 43%, before/in/after 1/1/0;" +
+     "W|S9P|X|FET W sell 9 perfected: major 40% (5.6x), swing 50% (2.3x), n=6, 30d win 50% vs 57%, before/in/after 1/0/1;" +
+     "4h|B9P|T|FET 4h buy 9 perfected: major 15% (2.7x), swing 36% (1.8x), n=179, 30c win 48% vs 46%, before/in/after 18/5/4;" +
+     "4h|S9P|T|FET 4h sell 9 perfected: major 16% (2.7x), swing 40% (2.1x), n=129, 30c win 51% vs 54%, before/in/after 17/1/2;" +
+     "4h|S9|T|FET 4h sell 9 plain: major 12% (2.2x), swing 37% (1.9x), n=65, 30c win 48% vs 54%, before/in/after 5/0/3;" +
+     "4h|S13|T|FET 4h sell 13: major 16% (2.8x), swing 41% (2.1x), n=44, 30c win 45% vs 54%, before/in/after 6/1/0;" +
+     "2h|B9|T|FET 2h buy 9 plain: major 15% (2.5x), swing 45% (2.4x), n=145, 30c win 49% vs 48%, before/in/after 10/0/11;" +
+     "2h|S9P|T|FET 2h sell 9 perfected: major 13% (2.1x), swing 35% (1.9x), n=276, 30c win 51% vs 52%, before/in/after 16/8/11;" +
+     "2h|S9|T|FET 2h sell 9 plain: major 13% (2.1x), swing 31% (1.7x), n=118, 30c win 52% vs 52%, before/in/after 7/0/8;" +
+     "2h|S13|T|FET 2h sell 13: major 14% (2.4x), swing 33% (1.7x), n=91, 30c win 51% vs 52%, before/in/after 10/2/1;" +
+     "1h|B9|T|FET 1h buy 9 plain: major 13% (2.1x), swing 36% (1.8x), n=256, 30c win 50% vs 47%, before/in/after 16/0/18;" +
+     "1h|B13|T|FET 1h buy 13: major 17% (2.6x), swing 33% (1.7x), n=230, 30c win 48% vs 47%, before/in/after 33/1/4;" +
+     "1h|S9|T|FET 1h sell 9 plain: major 13% (2.3x), swing 47% (2.4x), n=197, 30c win 58% vs 52%, before/in/after 13/0/13;" +
+     "1h|S13|T|FET 1h sell 13: major 13% (2.3x), swing 29% (1.5x), n=194, 30c win 51% vs 52%, before/in/after 22/3/1"
+
+// EIGEN findings 2024-10-01 - 2026-12-21 (binancev), run_stats.py sequential --grades
+EIGEN_GRADES = "D|B9P|S|EIGEN D buy 9 perfected: major 25% (5.6x), swing 22% (1.2x), n=10, 30d win 30% vs 36%, before/in/after 2/0/0;" +
+     "D|B13|W|EIGEN D buy 13: major 0% (0.0x), swing 0% (0.0x), n=5, 30d win 20% vs 36%;" +
+     "D|S9P|S|EIGEN D sell 9 perfected: major 20% (4.5x), swing 67% (4.0x), n=6, 30d win 67% vs 64%, before/in/after 1/0/0;" +
+     "3D|B9P|W|EIGEN 3D buy 9 perfected: major 0% (0.0x), swing 20% (1.0x), n=6, 30d win 17% vs 36%;" +
+     "4h|B9P|T|EIGEN 4h buy 9 perfected: major 18% (2.9x), swing 39% (1.9x), n=57, 30c win 53% vs 41%, before/in/after 9/0/1;" +
+     "4h|B13|T|EIGEN 4h buy 13: major 12% (2.1x), swing 32% (1.6x), n=25, 30c win 28% vs 41%, before/in/after 3/0/0;" +
+     "4h|S9P|T|EIGEN 4h sell 9 perfected: major 12% (2.1x), swing 33% (1.8x), n=33, 30c win 48% vs 59%, before/in/after 4/0/0;" +
+     "4h|S13|T|EIGEN 4h sell 13: major 17% (2.9x), swing 50% (2.7x), n=12, 30c win 67% vs 59%, before/in/after 1/0/1;" +
+     "2h|B13|T|EIGEN 2h buy 13: major 22% (3.7x), swing 35% (1.8x), n=51, 30c win 47% vs 44%, before/in/after 7/1/3;" +
+     "2h|S9|T|EIGEN 2h sell 9 plain: major 20% (3.7x), swing 33% (1.8x), n=16, 30c win 60% vs 55%, before/in/after 1/0/2;" +
+     "2h|S13|T|EIGEN 2h sell 13: major 22% (4.0x), swing 35% (1.9x), n=23, 30c win 52% vs 55%, before/in/after 4/1/0;" +
+     "1h|S9P|T|EIGEN 1h sell 9 perfected: major 14% (2.5x), swing 36% (1.9x), n=143, 30c win 53% vs 54%, before/in/after 14/3/3;" +
+     "1h|S9|T|EIGEN 1h sell 9 plain: major 17% (3.0x), swing 47% (2.4x), n=47, 30c win 64% vs 54%, before/in/after 4/0/4"

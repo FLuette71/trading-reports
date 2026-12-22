@@ -1,0 +1,142 @@
+# Findings
+
+Short results of the backtests and statistics, one section per topic. Newest information on top of each section.
+Small samples are marked; treat them as tendencies, not rules.
+
+---
+
+## Sequential 9/13
+
+**Test assets:** BTC (Bitstamp BTCUSD, 2016 – Dec 2026) and ETH (Binance ETHUSDT, Aug 2017 – Dec 2026), daily / 3D / weekly and 4h / 2h / 1h · **Tool:** `run_stats.py sequential` ·
+**Indicator:** FL Sequential 9/13 Exhaustion · **Date:** 2026-12-21
+
+Turns used: swing low / high = lowest low / highest high of ±28 days (≈ 4 per year), major = ±91 days (≈ 1 per year).
+A signal counts when the turn is within ±7 days of its candle. Lift = hit rate ÷ hit rate of a random candle.
+
+**BTC – works (buy side only):**
+- **Perfected 3D buy 9 is the best low signal:** 80 % at swing lows (chance 20 %), 40 % at major lows (chance 5 %);
+  30 days later up in 73 % of cases (median +6 %, average day 57 %).
+- **Perfected daily buy 9:** 59 % at swing lows (3.3x chance); usually before the low or in the low candle itself
+  (all 3 major-low hits: Jan 2022, Jun 2022, Feb 2026 were in the low candle).
+- **Plain (not perfected) buy 9 is barely better than chance** (daily 38 %, 3D 20 %) and usually comes 2–3 days
+  after the low: a late confirmation at most.
+- **Daily buy 13 = early warning:** when it was near a low, always 1–8 days before it, with about −10 % more downside after the signal.
+  Near a major low 22–29 % of the time (4.9–6.3x chance); 90 days later up in 67–71 % (median +21 %). Rare: 9 in 11 years.
+- **13 followed by a new perfected 9 of the same side (within 3–10 candles) is NOT a stronger signal:** it means the
+  trend continues. Daily sell cases: 0 of 7 at a swing high, BTC higher 30 days later in 7 of 7 (median +33 %).
+  Buy case May 2022: −40 % more to the June low.
+- **Weekly buy 9 came too early** (2 cases, both perfected, 2022): 6–8 days before the low with −24 % more downside.
+  Not a reason to go all-in; fits continued DCA.
+
+**BTC – does not work: the sell side.**
+- Daily / 3D sell 9 and sell 13 almost never mark major highs (0–11 %); after them BTC mostly kept rising.
+  In bull phases they show trend strength, not tops. Perfected sell 9s add nothing (most sell 9s are perfected).
+- Only exception: weekly sell 13 (5 cases, 3 at swing highs, caught Apr 2021). Tops without any 13: Dec 2017,
+  Nov 2021, Oct 2025.
+
+**Coverage is low:** only 2 of 11 major lows had a daily 13 nearby, about half had a daily 9. Most turns come without
+a signal.
+
+**Lower timeframes 4h / 2h / 1h** (BTC Bitstamp 2016 – Dec 2026, `run_stats.py sequential --scale candles --tfs 4h,2h,1h`;
+turns and window in candles of each timeframe: swing ±28, major ±91, window ±7 candles):
+- **Signals find turns on both sides:** lift at major turns 1.7–3.4x, with large samples (50–360 thirteens, 250–1,200 nines
+  per timeframe). Best: **4h sell 13** (2.8x, n=93) and **2h buy 13** (3.4x, n=114).
+- **The sell side works intraday** (unlike daily): intraday tops are short-term exhaustion, not cycle tops.
+- **Perfected makes no difference below daily** (4h perfected buy 9 1.7x vs all buy 9 2.2x at major lows).
+- **13s come before the turn** (2h buy 13 at major lows: 21 before / 1 in / 1 after; 4h sell 13: 10 / 3 / 1).
+- **Forward returns ≈ drift** (median ±0–2 %): the turns are small. Exception: 2h buy 13, up after 30–90 candles in
+  61–62 % vs 53–54 % average.
+- Use: timing for entries / exits in the direction of the higher-timeframe trend, not a standalone signal.
+
+**ETH** (Binance ETHUSDT, Aug 2017 – Dec 2026; ETH is no steadily rising asset: at ~$1,560 it is about at its Jan 2018
+high, so both sides get a fair test; same settings as BTC):
+- **Perfected buy 9 is again the best low signal, stronger than on BTC:** daily 25 % at major lows (4.7x chance), up
+  after 7 days in 72 % (+4.7 %) and after 90 days in 71 % (+19.7 %) vs 51 / 54 % average. 3D: 57 % at major lows (9.5x,
+  n=7). Weekly: 40 % (n=5). Plain buy 9s are weaker and come after the low (3D plain: down after 90 days, −26 %).
+- **The sell side works on ETH on weekly and daily 9s:** weekly perfected sell 9 at major highs 38 % (6.3x, 3 of 8),
+  ETH lower after 7 days in 75 % and median −32 % after 90 days. Daily plain sell 9: 25 % at major highs (5.7x, n=12),
+  ETH lower after 90 days in 58 % (median −19 %). Daily perfected sell 9 is weak (1.8x), 3D sell signals don't work.
+- **13s don't work on ETH daily / 3D / weekly:** 0 of 11 major lows and 0 of 9 major highs had a 13 nearby
+  (daily buy 13 n=6, sell 13 n=9, weekly sell 13: 2 cases, both wrong, ETH +27 % after 30 days).
+  Opposite to BTC, where the daily buy 13 was a good early warning.
+- **4h / 2h / 1h like BTC:** lift 1.3–2.9x at major turns on both sides (best: 4h buy 13 2.9x, n=54), 13s mostly
+  before the turn, forward returns ≈ drift.
+- **13 followed by a perfected 9:** too few ETH cases to judge (1–3 per timeframe).
+
+**BTC vs ETH in short:** perfected buy 9 (daily / 3D) works on both. Sell signals only work where the asset is not in a
+long uptrend (ETH weekly / daily 9s; BTC only intraday and the rare weekly sell 13). The daily buy 13 worked on BTC, not
+on ETH.
+
+**Ten more coins** (2026-12-22; daily data from `history/` – SOL, XRP, LINK, ADA, TAO, SUI, NEAR, TIA, FET, EIGEN – and
+Binance futures 30m from Jun 2025 for the 4h / 2h / 1h test; fixed grade rule of `--grades`). Grades D / 3D / W:
+
+| Signal | strong (★) | warning (⚠) | weak |
+|---|---|---|---|
+| D perfected buy 9 | BTC, ETH, LINK, NEAR, EIGEN | – | – |
+| 3D perfected buy 9 | BTC, ETH, XRP, ADA, SUI | NEAR | EIGEN |
+| D buy 13 | SOL, LINK, FET | BTC | SUI, EIGEN |
+| D plain sell 9 | ETH, XRP, ADA, NEAR | – | LINK, FET |
+| D perfected sell 9 | SOL, LINK, TAO, TIA, EIGEN | NEAR | BTC, ADA |
+| W perfected sell 9 | ETH, LINK, NEAR | FET | BTC |
+| D sell 13 | – | FET | BTC, ETH, SOL, LINK |
+
+- **Most reliable everywhere: perfected buy 9 on D and 3D** – strong on 5 coins each, almost never weak.
+- **Daily sell 13 never works** (weak on 4 coins, a warning on FET, strong nowhere).
+- **Sell signals work on many altcoins** (daily 9s, weekly perfected sell 9), not on BTC: the BTC finding (no sell side)
+  is about BTC's long uptrend, not the indicator.
+- **Everything else is coin specific**: use each coin's own grades, not a general rule.
+- Data notes: TIA only from 2025-03-09 (the Yahoo series is another token before that); TAO, SUI, EIGEN, TIA have
+  2 years of data or less, so many cells have fewer than 4 signals; no intraday data for TIA, FET, EIGEN.
+
+**Monthly update / new coin:** `python3 run_stats.py sequential --symbol BTCUSD --source bitstamp --grades` (same for
+`--symbol ETHUSDT` or any other coin) prints the findings of all six timeframes in one compact table, graded by a fixed
+rule, plus the grade block for FL Sequential 9/13 Exhaustion (paste over the coin's block in the script).
+
+**Not tested yet:** other assets, other lookbacks (`--lb`, `--cd-lb`), intraday signal filtered by the HTF trend.
+
+---
+
+## Cycle DCA (FL BTC Cycle DCA)
+
+**Test asset:** BTC (Bitstamp BTCUSD daily, 2016 – Dec 2026) and ETH (Binance ETHUSDT from 2017) · **Tool:**
+`run_stats.py dca` · **Strategy:** FL BTC Cycle DCA v4 · **Date:** 2026-12-21
+
+- Rules: weekly DCA in the bear-market buy zone (expected drawdown learned only from finished cycles), all-in when the
+  3D Supertrend turns up, sell in the top window after the halving, short 1x with idle cash while 3D + weekly
+  Supertrend are down.
+- **BTC:** from Feb 2018 74x (max DD −63 %), from 2023 7.1x (−28 %); buy & hold 4.6x / 2.8x.
+- **Drawdown −63 %** comes from holding through 2019–2020 incl. COVID; no tested rule removes it.
+- **ETH must use the BTC cycle:** with its own cycles it treats the May 2021 crash as a bear market and fails
+  (0.3–0.6x since 2023). On the BTC cycle: 44.9x from 2018 (DD −90 % in the 2018 cycle), 2.8x from 2023 (B&H 1.3x).
+  Most of the ETH gain comes from the daily short. It missed the Aug 2025 ETH top (sold Jun 2025 at $2,228).
+
+## Risk regime (FL Risk Matrix) in the Cycle DCA
+
+**Test asset:** BTC and ETH as above · **Score:** Gold/Silver below, BTC/Gold and Copper/Gold above their 20-week
+average, 0–3 of 3 · **Date:** 2026-12-21
+
+- **BTC: all three rules help**, together 74x → 91x (from 2018) and 7.1x → 9.7x (from 2023), same max drawdown:
+  a) slower DCA in risk-off, b) all-in at full risk-on (3/3), c) short only in risk-off.
+- Few decisions drive it (all-in at $19,576 in Oct 2022, earlier short exit in 2026): a filter, not a proven edge.
+- **ETH: only rule b helps** (2.5x → 2.8x from 2023). Rule c halves the result (44.9x → 23.2x): ETH falls hard while
+  the macro ratios still look fine. Rule a does nothing.
+- BTC bottoms came during risk-off, so use the score for the pace, not as a hard buy filter.
+- Yahoo futures reproduce the TradingView score in most weeks, sometimes one week later.
+
+## Supertrend (FL Supertrend vs Structure Backtest)
+
+**Test asset:** BTC and ETH, 2017 / 2020 – Dec 2026 · **Tool:** `run_stats.py supertrend --sweep` · **Date:** Dec 2026
+
+- **BTC best:** 3D ATR ~21 / factor 3 long; own short on weekly 10/5 (+57 %/yr, −40 % DD since 2017; with short
+  +70 %/−49 %, only 4 shorts).
+- **ETH best:** 3D 15/1.5 long + daily 10/1.5 short (+89 %/yr, −56 %); long and short need different settings.
+- Simple take-profit and RSI take-profit hurt in the long run. Taking 50 % at +50 % costs almost nothing on BTC.
+  A stop at the Supertrend line avoids liquidations but is expensive.
+
+## Leverage
+
+**Test asset:** BTC and ETH with the Supertrend setups above, fixed size per trade · **Date:** Dec 2026
+
+- BTC 3D setups were never liquidated, even at 10x. ETH was liquidated at 5x on 10 Oct 2025 (the daily close itself
+  fell −12 %, so cutting the wick does not help).
+- Suggested maximum: BTC ≤ 2x, ETH ≤ 1.5–2x.
