@@ -92,6 +92,17 @@ Binance futures 30m from Jun 2025 for the 4h / 2h / 1h test; fixed grade rule of
 `--symbol ETHUSDT` or any other coin) prints the findings of all six timeframes in one compact table, graded by a fixed
 rule, plus the grade block for FL Sequential 9/13 Exhaustion (paste over the coin's block in the script).
 
+**At FL Key Levels** (`sequential --at-levels`, tested on BTC Bitstamp 2016–2026 and ETH Binance 2017–2026,
+zone = a key level within 0.3 % of the signal's 9-candle extreme, levels known at that time):
+- **A 9 / 13 at a key level finds turns better than a 9 / 13 in open space**, measured against any candle in the same
+  situation. Intraday (4h / 1h, 20–470 signals per row) the lift in a zone is mostly 1.8–2.7x, in a box (levels of 2+
+  groups) up to 3–8x, in open space 1.2–2x. Strongest: perfected buy 9 and buy 13 in a box (BTC 1h buy 13: 4.5x
+  major, ETH 4h perfected buy 9: 8.0x major).
+- **Raw hit rates are lower in zones**: big turns are new extremes, so they often lie beyond all known levels. A level
+  alone (any candle) finds turns less often than open space; the signal lifts it the most.
+- Daily / 3D / weekly: too few signals per zone (2–15) for a conclusion. BTC daily perfected sell 9 in a zone: 50 %
+  swing hits (n=12) vs 16 % in open space (n=45), the only clear daily difference.
+
 **Not tested yet:** other assets, other lookbacks (`--lb`, `--cd-lb`), intraday signal filtered by the HTF trend.
 
 ---

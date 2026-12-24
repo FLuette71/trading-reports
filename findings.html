@@ -15,7 +15,7 @@ code{background:#1b1f27;padding:1px 4px;border-radius:4px}pre{background:#1b1f27
 </main>
 <script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
 <script>
-fetch("FINDINGS.md?v=202612240024").then(r => r.text()).then(t => {
+fetch("FINDINGS.md?v=202612240807").then(r => r.text()).then(t => {
   document.getElementById("doc").innerHTML = window.marked ? marked.parse(t) : "<pre>" + t.replace(/</g, "&lt;") + "</pre>";
 });
 </script>
