@@ -112,6 +112,20 @@ zone = a key level within 0.3 % of the signal's 9-candle extreme, levels known a
   - Raw hit rates: any candle in a box finds fewer major turns than one outside (BTC 4h 3.9 % vs 6.2 %), so a box
     alone is no reversal signal; a 9 / 13 inside it is.
 
+## Key Levels boxes as support / resistance
+
+`run_stats.py boxes`, website run 25 Dec 2026, 18 coins, 30m candles. Box = the confluence box of FL Key Levels (Pine
+rule, levels known at the start of the day). First touch per day; hold = 1 % bounce from the near edge before a 30m close
+0.3 % beyond the far edge, within 24 h; rate = hold / (hold + break).
+- **Boxes hold 76–88 % of the time, single levels only 39–47 %** - but most of that is the width of the box: a placebo
+  zone of exactly the same width at the same distance from the price, away from every level, holds 62–100 %.
+- **Against the placebo the box adds a little**: support 84 % vs 79 % (median of the coins, better by 8+ points on 7 of 18
+  coins, worse on 2), resistance 81 % vs 73.5 % (better on 9 of 18, worse on none). Slightly stronger as resistance.
+- Box touches end undecided (no 1 % bounce, no break) far more often than placebo touches: price tends to stall in a
+  box. Placebo samples are small (29–384 tests per coin and side).
+- Takeaway: treat a box as a zone where price slows down, not as a reliable turn by itself; the turn signal is a
+  9 / 13 inside it (see Sequential).
+
 **Not tested yet:** other assets, other lookbacks (`--lb`, `--cd-lb`), intraday signal filtered by the HTF trend.
 
 ---
