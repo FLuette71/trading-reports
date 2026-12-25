@@ -140,6 +140,17 @@ the next level + break-even + rest at 1.5 ATR, time stop only.
   runs through the box and the stop first and turns afterwards; the turn counts for the lift, the trade is already out.
 - Next to test: entry after a confirmation (close back below the box / below the signal candle's low), or a stop wider
   than the box (e.g. + 1 daily ATR), instead of entering at the signal close.
+- **Entry variants** (website run 25 Dec 2026, 18 coins pooled, same 12 take-profit rules): close back out of the box
+  on the far side within 12 candles, stop order at the signal candle's low / high, stop 1 daily ATR beyond the box.
+  - **No entry makes it a clear edge**; every combination stays between about -0.2 and +0.2 R per trade, before fees.
+  - The confirmation close lifts the weakest setups to around zero: 4h sell 13 from -0.17…0.00 to -0.07…+0.20 R (89
+    trades; best: time stop only +0.20 R), 4h buy 13 to -0.07…+0.06, 1h buy 13 from about -0.15 to about -0.08 R.
+    It does not help the 1h sell 13 (+0.01…+0.07 at the signal close, about 0 confirmed) or the perfected sell 9.
+  - The wide stop only shrinks everything towards zero R (more risk per trade, same move).
+  - 4h perfected buy 9 with 'time stop only' is +0.12…+0.21 R (459–669 trades): holding a long for 8 days mostly picks
+    up the up-drift of crypto, not a box effect.
+- Takeaway: the 9 / 13 in a box marks where a turn is likely, but none of these mechanical entries extracts money from
+  it. Next candidates: an order-flow trigger (trapped longs / shorts from FL Volume CVD) as the entry.
 
 **Not tested yet:** other assets, other lookbacks (`--lb`, `--cd-lb`), intraday signal filtered by the HTF trend.
 
