@@ -126,6 +126,21 @@ rule, levels known at the start of the day). First touch per day; hold = 1 % bou
 - Takeaway: treat a box as a zone where price slows down, not as a reliable turn by itself; the turn signal is a
   9 / 13 inside it (see Sequential).
 
+## Take-profit rules for a 9 / 13 in a box
+
+`run_stats.py tptest`, website run 25 Dec 2026, 18 coins pooled, no fees. Entry at the close of the signal candle, stop
+beyond the box and the signal's 9-candle extreme + 0.1 daily ATR, time stop after 48 candles, stop first when stop and
+target fall into one 30m candle. Rules: next level (with / without 1R minimum), 1–3R, 0.5–1.5 daily ATR, 2 / 4 %, half at
+the next level + break-even + rest at 1.5 ATR, time stop only.
+- **No take-profit rule makes this entry profitable**: 4h sell 13 (129 trades) -0.17 to 0.00 R per trade, 4h perfected
+  sell 9 (479) -0.09 to 0.00 R, 1h sell 13 (849) +0.01 to +0.07 R (positive on 10–12 of 18 coins, but fees of ~0.1 %
+  per round trip cost about the same). Buy signals in a box lose with every rule (1h buy 13 -0.11 to -0.18 R).
+- The take-profit choice hardly matters (spread 0.1–0.2 R): the problem is the entry and the stop, not the exit.
+- Why the high reversal lift does not turn into trades: 13s come early (see BTC: 1–8 days early on daily), so price often
+  runs through the box and the stop first and turns afterwards; the turn counts for the lift, the trade is already out.
+- Next to test: entry after a confirmation (close back below the box / below the signal candle's low), or a stop wider
+  than the box (e.g. + 1 daily ATR), instead of entering at the signal close.
+
 **Not tested yet:** other assets, other lookbacks (`--lb`, `--cd-lb`), intraday signal filtered by the HTF trend.
 
 ---
