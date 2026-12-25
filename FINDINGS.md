@@ -102,6 +102,15 @@ zone = a key level within 0.3 % of the signal's 9-candle extreme, levels known a
   alone (any candle) finds turns less often than open space; the signal lifts it the most.
 - Daily / 3D / weekly: too few signals per zone (2–15) for a conclusion. BTC daily perfected sell 9 in a zone: 50 %
   swing hits (n=12) vs 16 % in open space (n=45), the only clear daily difference.
+- **All 18 coins** (website run 25 Dec 2026, Binance archive / Bitstamp, 4h and 1h): a 9 / 13 at a key level beats one in
+  open space on almost every coin (4h zone 1.9–11x vs open space 1.6–2.6x; 1h zone 1.6–3.3x vs 1.5–2.1x).
+- **In the FL Key Levels confluence box** (exact Pine rule: levels within 0.25 daily ATR, an HTF level and 2+ kinds;
+  lift vs any candle in a box, median of the coins):
+  - **4h sell signals: 3.8x in a box vs 2.0x outside**, better on 13 of 17 coins (worse on XRP, SEI, BONK).
+  - 4h buy signals: 2.9x vs 2.05x, better on 10 of 18 coins (worse on LINK, NEAR, AVAX).
+  - 1h: hardly a difference (buy 1.95x vs 1.9x, sell 2.35x vs 1.9x); the box matters on 4h, not on 1h.
+  - Raw hit rates: any candle in a box finds fewer major turns than one outside (BTC 4h 3.9 % vs 6.2 %), so a box
+    alone is no reversal signal; a 9 / 13 inside it is.
 
 **Not tested yet:** other assets, other lookbacks (`--lb`, `--cd-lb`), intraday signal filtered by the HTF trend.
 
