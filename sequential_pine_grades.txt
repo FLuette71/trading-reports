@@ -1,13 +1,13 @@
-// FL Sequential 9/13 Exhaustion - grade blocks, generated 2026-12-25
+// FL Sequential 9/13 Exhaustion - grade blocks, generated 2026-12-26
 
-// BTC findings 2016-01-01 - 2026-12-25 (bitstamp), run_stats.py sequential --grades
+// BTC findings 2016-01-01 - 2026-12-26 (bitstamp), run_stats.py sequential --grades
 BTC_GRADES = "D|B9P|S|BTC D buy 9 perfected: major 12% (2.6x), swing 59% (3.3x), n=28, 30d win 52% vs 57%, before/in/after 0/3/0;" +
      "D|B13|X|BTC D buy 13: major 22% (4.9x), swing 44% (2.5x), n=9, 30d win 44% vs 57%, before/in/after 2/0/0;" +
      "D|S9P|W|BTC D sell 9 perfected: major 7% (1.5x), swing 23% (1.3x), n=57, 30d win 26% vs 43%, before/in/after 1/1/2;" +
      "D|S13|W|BTC D sell 13: major 0% (0.0x), swing 11% (0.6x), n=19, 30d win 21% vs 43%;" +
      "3D|B9P|S|BTC 3D buy 9 perfected: major 40% (7.9x), swing 73% (3.7x), n=11, 30d win 73% vs 57%, before/in/after 2/1/1;" +
      "3D|B9|W|BTC 3D buy 9 plain: major 0% (0.0x), swing 20% (1.0x), n=5, 30d win 40% vs 57%;" +
-     "3D|S9P|W|BTC 3D sell 9 perfected: major 10% (1.9x), swing 38% (1.9x), n=21, 30d win 38% vs 43%, before/in/after 1/0/1;" +
+     "3D|S9P|W|BTC 3D sell 9 perfected: major 10% (1.8x), swing 38% (1.9x), n=21, 30d win 38% vs 43%, before/in/after 1/0/1;" +
      "3D|S9|S|BTC 3D sell 9 plain: major 17% (3.2x), swing 50% (2.5x), n=6, 30d win 50% vs 43%, before/in/after 1/0/0;" +
      "3D|S13|W|BTC 3D sell 13: major 0% (0.0x), swing 29% (1.4x), n=7, 30d win 71% vs 43%;" +
      "W|S9P|W|BTC W sell 9 perfected: major 0% (0.0x), swing 25% (1.0x), n=8, 30d win 25% vs 43%;" +

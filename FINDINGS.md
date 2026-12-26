@@ -151,6 +151,14 @@ the next level + break-even + rest at 1.5 ATR, time stop only.
     up the up-drift of crypto, not a box effect.
 - Takeaway: the 9 / 13 in a box marks where a turn is likely, but none of these mechanical entries extracts money from
   it. Next candidates: an order-flow trigger (trapped longs / shorts from FL Volume CVD) as the entry.
+- **Trapped-traders entry** (FL Volume CVD Dashboard rule: 30m swing failure of the last 20 columns, Delta % of the volume
+  beyond the level >= 20 % in the breakout direction; delta from 5m candles, the indicator uses 1m; within 12 candles after
+  the signal, stop above / below the trap column; website run 25 Dec 2026, 18 coins):
+  - **Sell side improves, buy side gets worse.** 1h sell 13: +0.01 to +0.11 R with every take-profit rule (380 trades,
+    positive on 10 of 18 coins); 4h perfected sell 9: -0.01 to +0.40 R (320 trades), but the best (+0.40, time stop only)
+    wins only 13 % of trades with a -56 R drawdown, i.e. a few big drops carry it; 4h sell 13 mixed (-0.19 to +0.10).
+  - Buy signals with trapped sellers: -0.06 to -0.34 R, worse than entering at the signal close.
+  - After fees the sell-side gains are small; the trap is the best trigger so far for shorts, not yet a robust edge.
 
 **Not tested yet:** other assets, other lookbacks (`--lb`, `--cd-lb`), intraday signal filtered by the HTF trend.
 
