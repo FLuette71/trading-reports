@@ -172,6 +172,15 @@ the next level + break-even + rest at 1.5 ATR, time stop only.
   (the control longs show the same).
 - The edge is smaller than the fees of ~0.05-0.15 R per trade. The range VAH / VAL is a better place for a short SFP than
   a random swing, but an SFP alone is not enough: it needs a filter (trapped traders, 9 / 13, the range's position).
+- **4h short at the range VAH, filters** (one signal per day, entry at the 4h close, stop above the wick + 0.1 ATR):
+  - all 3,633 VAH SFPs: +0.03 to +0.13 R depending on the target (positive on 11-16 of 18 coins; best fixed target
+    1 daily ATR +0.10)
+  - + trapped buyers above the VAH (CVD rule with the VAH as level, 1,547 trades): +0.04 to +0.13 R, about the same
+  - + sell 9 / 13 in the last 4 candles (315): -0.02 to +0.08 R, no help alone
+  - + both (133 trades): +0.06 to +0.26 R (1 ATR target), the best average but only 8 of 17 coins positive: small sample
+  - 30m candle with SFP + trapped buyers at the VAH, entry at its close (3,531): +0.04 to +0.18 R, the best broad
+    variant (12-14 of 18 coins, opposite VA +0.15, time stop +0.18)
+  - Gross edge 0.1-0.15 R against ~0.05-0.15 R fees: a candidate, not yet a system.
 
 **Not tested yet:** other assets, other lookbacks (`--lb`, `--cd-lb`), intraday signal filtered by the HTF trend.
 
