@@ -160,6 +160,19 @@ the next level + break-even + rest at 1.5 ATR, time stop only.
   - Buy signals with trapped sellers: -0.06 to -0.34 R, worse than entering at the signal close.
   - After fees the sell-side gains are small; the trap is the best trigger so far for shorts, not yet a robust edge.
 
+## SFPs at FL Auto Ranges levels (18 coins, website run 26 Dec 2026)
+
+- Ranges from overlapping daily value areas (FL Auto Ranges v2 rule: 2 days outside, at least 4 days). Signal: a 4h / 1h
+  candle wicks beyond a range level and opens and closes back inside; entry at its close, stop beyond the wick + 0.1 daily
+  ATR, time stop 48 candles, no fees. Control: SFPs of the 20-candle high / low away from range levels.
+- **4h short at the range VAH / VAL is the best group:** +0.03 to +0.09 R with every target (6,898 trades, positive on
+  12-14 of 18 coins), where the control SFPs are around 0. Range high / low and previous range levels: about 0 to +0.04 R.
+- 1h shorts: VAH / VAL +0.00 to +0.06 R, but the plain swing SFPs do as well, so the range adds nothing on 1h.
+- Longs lose with every fixed target (-0.01 to -0.07 R); only the time stop is positive, which is the crypto up-drift
+  (the control longs show the same).
+- The edge is smaller than the fees of ~0.05-0.15 R per trade. The range VAH / VAL is a better place for a short SFP than
+  a random swing, but an SFP alone is not enough: it needs a filter (trapped traders, 9 / 13, the range's position).
+
 **Not tested yet:** other assets, other lookbacks (`--lb`, `--cd-lb`), intraday signal filtered by the HTF trend.
 
 ---
