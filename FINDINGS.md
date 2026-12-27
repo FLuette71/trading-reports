@@ -253,6 +253,16 @@ the next level + break-even + rest at 1.5 ATR, time stop only.
   - Supertrend flip +0.82 and a 4h close beyond the entry range AVWAP +0.71 are about as good
   - so the edge does not depend on an arbitrary holding time; the range trail is the exit that matches the picture of a
     trend that moves from range to range
+- **Countertrend range breakouts and Supertrend exits** (website run 27 Dec 2026, 18 coins):
+  - the same retest / acceptance entries against the range order (and against the higher Supertrend) are about
+    break-even: acceptance 4h countertrend +0.08 R (next old AVWAP) .. +0.25 R (coin Supertrend 1D 10/3), retest 4h
+    -0.15 .. +0.09; with the trend the same entries earn +0.6 .. +0.8 R. BTC countertrend: -0.4 R
+  - 40 % at the next old range AVWAP + the rest on the coin's 1D Supertrend: countertrend acceptance 4h +0.15 .. +0.18,
+    acceptance 1D +0.29 .. +0.32; with the trend +0.75, so the partial take profit costs a little
+  - the 4h Supertrend exits too early (with the trend +0.4 .. +0.57, countertrend about 0); the 1D one is as good as
+    the range trail. The three 1D settings (ATR 10/2, 10/3, 21/3) differ by only a few hundredths per coin; 4h vs 1D
+    matters much more than the setting
+  - conclusion: trade the breakouts with the trend; countertrend breakouts at most to the next old AVWAP, small size
 
 **Not tested yet:** other assets, other lookbacks (`--lb`, `--cd-lb`), intraday signal filtered by the HTF trend.
 
