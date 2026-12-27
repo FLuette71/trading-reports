@@ -235,6 +235,15 @@ the next level + break-even + rest at 1.5 ATR, time stop only.
   - MFE 4h: median 1.1 R, 35 % reach 2R, 18 % reach 5R, 10 % reach 10R: many small losses, few big trend runs,
     so fixed 2R / 3R targets cut the edge; exits on a close back inside the value area work best
   - fees: with the tight stop 1R is small (about 0.5-1 % of price), so ~0.1 % fees cost ~0.1-0.2 R per trade
+- **Acceptance entry and exits at older ranges** (website run 27 Dec 2026, 18 coins, same stop / exits):
+  - acceptance = the first 4h / daily candle that opens and closes outside the value area after a close inside;
+    about as good as the retest and with more trades: 4h with the range order + Supertrend 1,531 trades, +0.40 (10R) /
+    +0.77 / +0.81 R (back in value 4h / 1D); daily candle 715 trades, +0.56 / +0.62 / +0.66 R, 11-13 of 18 coins
+  - exit at the next old VA edge (older ranges, at least 0.5R away): weaker, +0.28 to +0.43 R (4h, range order)
+  - exit at the next old AVWAP: about like 'back in value' (+0.45 to +0.71 R); the previous range AVWAP is rarely in
+    front of the trade, so that column mostly equals 'back in value 1D'
+  - CVD divergence is a warning only for the retest; for the acceptance entry divergence trades did as well or better
+  - conclusion: let the trend run until the value area of the entry is reclaimed; old levels as targets cut the edge
 
 **Not tested yet:** other assets, other lookbacks (`--lb`, `--cd-lb`), intraday signal filtered by the HTF trend.
 
