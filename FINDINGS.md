@@ -192,6 +192,20 @@ the next level + break-even + rest at 1.5 ATR, time stop only.
     failed breakout pays.
   - With the new start rule the 4h VAH short + trapped buyers lost its edge (+0.04 to +0.08); the 30m trapped entry
     +0.06 to +0.11. All edges stay at about the size of the fees.
+- **Update rate of the value area** (website run 27 Dec 2026, 18 coins): VAH / VAL / POC from completed days only (1D,
+  as the Pine script) or developing every 4h / 1h (current day included). The results differ by only 0.01-0.04 R in
+  every group, without a pattern; on 4h signals 4h and 1h updates are identical. Keep the daily update.
+- **SFPs at the AVWAPs of FL Auto Ranges** (current range start, previous range start, previous range extreme), long and
+  short, direction filters by AVWAP slope (vs 1 day earlier) and Supertrend (BTC sweep: 3D ATR 21 / F 3 up, W ATR 10 / F 5
+  down, used for all coins):
+  - no filter: about 0 R with fixed targets (-0.02 to +0.03); with the trend (slope or Supertrend): 0 to -0.04 R
+  - against the AVWAP slope is the best: 4h current range AVWAP +0.08 to +0.11 R (2,728 trades, 14-16 of 18 coins),
+    previous range start +0.02 to +0.10; on 1h only +0.02 to +0.04
+  - Supertrend direction makes no difference (-0.04 to +0.09, mixed)
+  - the time-stop column is positive everywhere (+0.13 to +0.41), also without a filter: crypto drift plus wide
+    swings, not an AVWAP effect
+  - Inside a range the AVWAP works as a mean-reversion level: an SFP against its slope pays a little, one with it
+    does not. Still about the size of the fees.
 
 **Not tested yet:** other assets, other lookbacks (`--lb`, `--cd-lb`), intraday signal filtered by the HTF trend.
 
