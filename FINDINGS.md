@@ -223,6 +223,18 @@ the next level + break-even + rest at 1.5 ATR, time stop only.
     0.25-0.8 ATR (sweeps beyond the extreme need room)
   - more room means more winners but smaller R per winner; the net effect is about zero. The tight stop is the
     better default for the AVWAP and VAH setups.
+- **First retest of the current range value area from outside** (run_stats.py retest, website run 27 Dec 2026, 18
+  coins; entry at the retest candle close, stop beyond its wick + 0.1 daily ATR, trades up to 30 days, no fees):
+  - the first edge in the range tests that is clearly larger than the fees, and it grows with trend-sized exits
+  - 4h with the range order (1,993 trades): +0.06 (2R) / +0.25 (10R) / +0.46 (4h close back in value) / +0.51 R
+    (daily close back in value), positive on 12-14 of 18 coins
+  - + Supertrend (BTC sweep settings, 971 trades): +0.29 (10R) / +0.62 / +0.72 R (back in value 4h / 1D), 13-14 of 18
+  - 1h with the range order + Supertrend (1,944 trades): +0.31 (10R) / +1.07 / +1.20 R (back in value 4h / 1D)
+  - CVD divergence works as a warning: with divergence -0.08 to +0.31 R (199 trades on 4h), without +0.06 to +0.54
+  - AVWAP right side changes nothing (almost all retests are on the right side); AVWAP touched: only 44 / 27 trades
+  - MFE 4h: median 1.1 R, 35 % reach 2R, 18 % reach 5R, 10 % reach 10R: many small losses, few big trend runs,
+    so fixed 2R / 3R targets cut the edge; exits on a close back inside the value area work best
+  - fees: with the tight stop 1R is small (about 0.5-1 % of price), so ~0.1 % fees cost ~0.1-0.2 R per trade
 
 **Not tested yet:** other assets, other lookbacks (`--lb`, `--cd-lb`), intraday signal filtered by the HTF trend.
 
