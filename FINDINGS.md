@@ -206,6 +206,14 @@ the next level + break-even + rest at 1.5 ATR, time stop only.
     swings, not an AVWAP effect
   - Inside a range the AVWAP works as a mean-reversion level: an SFP against its slope pays a little, one with it
     does not. Still about the size of the fees.
+- **AVWAP setups A / B / C** (= Test trades of FL Auto Ranges v9; website run 27 Dec 2026, 18 coins, 4h):
+  - A, range AVWAP against its slope: +0.07 to +0.11 R with every target (2,658 trades, 11-15 of 18 coins), best
+    the opposite VA edge +0.11; on 1h +0.02 to +0.05
+  - B, previous range extreme AVWAP with the range order (resistance in a downtrend, support in an uptrend):
+    -0.03 to +0.02 R (2,669 trades, 5-10 of 18 coins); the idea does not hold as a mechanical rule
+  - C, AVWAP from the range extreme in the leading direction, reversal side: -0.03 to +0.02 R (5,413 trades)
+  - the time stop stays positive everywhere (drift). A remains the only AVWAP setup with a small edge, below or at
+    the fees. Next: compare the test trades on the chart with the manual take-profit.
 
 **Not tested yet:** other assets, other lookbacks (`--lb`, `--cd-lb`), intraday signal filtered by the HTF trend.
 
