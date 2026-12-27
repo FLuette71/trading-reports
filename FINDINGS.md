@@ -270,7 +270,15 @@ the next level + break-even + rest at 1.5 ATR, time stop only.
     vs +0.10; positive on about half to 13 of 18 coins only
   - a 1D Supertrend flip between the two ranges changes little (acceptance 4h +0.42, retest 4h weaker); a 3D flip
     makes it worse (+0.18 / -0.22)
-  - next test: direct counter trades at the levels of the old countertrend range
+- **Direct trades at old countertrend ranges** (order blocks: a range that stepped down after an up step = support,
+  longs; mirrored = resistance, shorts; first reaction candle per VAH / POC / VAL after the block ended, block ends on a
+  daily close beyond its far side; website run 27 Dec 2026, 18 coins, about 15 trades per coin and level):
+  - only the far edge works (VAL of a support block, VAH of a resistance block): 4h trigger +0.39 R (next old AVWAP) /
+    +0.45 (1D Supertrend), 10-11 of 18 coins; 1h trigger +1.48 (1D Supertrend / range trail, 13 of 18, small stops)
+  - the near edge (first touch) is about 0 or negative, the POC in between
+  - big trend exits are needed, fixed 1R-5R targets are about 0
+  - a Supertrend flip since the block mostly hurts; the higher trend agreeing helps at the far edge (4h +0.84, 1h +2.24,
+    few trades)
 
 **Not tested yet:** other assets, other lookbacks (`--lb`, `--cd-lb`), intraday signal filtered by the HTF trend.
 
