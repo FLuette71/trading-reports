@@ -214,6 +214,15 @@ the next level + break-even + rest at 1.5 ATR, time stop only.
   - C, AVWAP from the range extreme in the leading direction, reversal side: -0.03 to +0.02 R (5,413 trades)
   - the time stop stays positive everywhere (drift). A remains the only AVWAP setup with a small edge, below or at
     the fees. Next: compare the test trades on the chart with the manual take-profit.
+- **Stop buffer 0.1 / 0.25 / 0.5 / 0.8 / 1.0 daily ATR beyond the SFP wick** (website run 27 Dec 2026, 18 coins, R
+  measured with the actual stop):
+  - a wider stop does not raise the average R: setup A falls from +0.11 (0.1 ATR, opposite VA) to +0.02-0.04 (0.5-1.0);
+    B stays at 0 to +0.06, C at -0.03 to +0.03 for every stop (C, 0.8 ATR, opposite VA: -0.01, 5 of 18 coins)
+  - 4h failed breakout at the VAH: +0.04 to +0.11 with 0.1-0.25 ATR, about 0 with 0.8-1.0
+  - exception: the failed breakout at the range high / low turns from about -0.04 (0.1 ATR) to +0.04 to +0.07 with
+    0.25-0.8 ATR (sweeps beyond the extreme need room)
+  - more room means more winners but smaller R per winner; the net effect is about zero. The tight stop is the
+    better default for the AVWAP and VAH setups.
 
 **Not tested yet:** other assets, other lookbacks (`--lb`, `--cd-lb`), intraday signal filtered by the HTF trend.
 
