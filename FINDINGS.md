@@ -181,6 +181,17 @@ the next level + break-even + rest at 1.5 ATR, time stop only.
   - 30m candle with SFP + trapped buyers at the VAH, entry at its close (3,531): +0.04 to +0.18 R, the best broad
     variant (12-14 of 18 coins, opposite VA +0.15, time stop +0.18)
   - Gross edge 0.1-0.15 R against ~0.05-0.15 R fees: a candidate, not yet a system.
+- **Failed breakouts vs retests, FL Auto Ranges v8 rules** (new range starts when price balances again, SFPs only in a
+  range with 4+ days, previous range levels only outside the current range; website run 26 Dec 2026, 18 coins):
+  - Failed breakout back into the range: works only at the VAH (4h short +0.04 to +0.11 R, 13 of 18 coins; 1h +0.03
+    to +0.08). At the range high / low it does not work (-0.07 to +0.03 R), at the VAL as a long neither.
+  - Retest that holds outside (RT, momentum) is as good or better: 4h long above the range high +0.09 R at 1R (12/18),
+    +0.12 at 3R, +0.40 with the time stop (10/18, a few trends carry it); 4h short below the VAL +0.05 at 1R (15/18);
+    retests of the previous range levels +0.13 to +0.22 R (only ~220 trades each).
+  - Range extremes: price that leaves the range tends to continue, not to come back. The VAH is the one level where the
+    failed breakout pays.
+  - With the new start rule the 4h VAH short + trapped buyers lost its edge (+0.04 to +0.08); the 30m trapped entry
+    +0.06 to +0.11. All edges stay at about the size of the fees.
 
 **Not tested yet:** other assets, other lookbacks (`--lb`, `--cd-lb`), intraday signal filtered by the HTF trend.
 
