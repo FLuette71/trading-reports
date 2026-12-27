@@ -263,6 +263,14 @@ the next level + break-even + rest at 1.5 ATR, time stop only.
     the range trail. The three 1D settings (ATR 10/2, 10/3, 21/3) differ by only a few hundredths per coin; 4h vs 1D
     matters much more than the setting
   - conclusion: trade the breakouts with the trend; countertrend breakouts at most to the next old AVWAP, small size
+- **Old countertrend ranges as order blocks** (website run 27 Dec 2026, 18 coins): countertrend breakout only when the
+  current range is direction changing (its POC steps the other way than the step before) and overlaps the most recent
+  older direction-changing range of the same step direction
+  - the overlap helps: acceptance 4h +0.39 R (next old AVWAP) vs +0.08 for all countertrend breakouts, retest 1h +0.59
+    vs +0.10; positive on about half to 13 of 18 coins only
+  - a 1D Supertrend flip between the two ranges changes little (acceptance 4h +0.42, retest 4h weaker); a 3D flip
+    makes it worse (+0.18 / -0.22)
+  - next test: direct counter trades at the levels of the old countertrend range
 
 **Not tested yet:** other assets, other lookbacks (`--lb`, `--cd-lb`), intraday signal filtered by the HTF trend.
 
