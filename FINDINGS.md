@@ -243,7 +243,16 @@ the next level + break-even + rest at 1.5 ATR, time stop only.
   - exit at the next old AVWAP: about like 'back in value' (+0.45 to +0.71 R); the previous range AVWAP is rarely in
     front of the trade, so that column mostly equals 'back in value 1D'
   - CVD divergence is a warning only for the retest; for the acceptance entry divergence trades did as well or better
-  - conclusion: let the trend run until the value area of the entry is reclaimed; old levels as targets cut the edge
+  - conclusion: let the trend run; old levels as targets cut the edge. Correction: 'back in value' only stops failed
+    breakouts (its exit is below the entry), the profits of that column come from the 30-day time cap
+- **Trend exits that take the profit at a market level** (website run 27 Dec 2026, 18 coins):
+  - Range trail (exit at the first 4h / daily candle that opens and closes beyond the opposite value edge of the newest
+    range in the trend direction): acceptance 4h, range order + Supertrend: +0.71 R (4h) / +0.70 R (1D), 13 of 18
+    coins; retest 4h: +0.60 / +0.68; acceptance 1D: +0.65 / +0.57
+  - the time cap matters little: range trail 1D with a 10 / 30 / 60 day cap: +0.61 / +0.70 / +0.68 (acceptance 4h)
+  - Supertrend flip +0.82 and a 4h close beyond the entry range AVWAP +0.71 are about as good
+  - so the edge does not depend on an arbitrary holding time; the range trail is the exit that matches the picture of a
+    trend that moves from range to range
 
 **Not tested yet:** other assets, other lookbacks (`--lb`, `--cd-lb`), intraday signal filtered by the HTF trend.
 
