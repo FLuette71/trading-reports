@@ -304,6 +304,14 @@ the next level + break-even + rest at 1.5 ATR, time stop only.
     acceptance 1D +1.3), those 5-30 % away lost (-0.5 .. -1.0); price close to the W50 is often just crossing it
   - removed shorts above the W50: mixed, few trades
   - idea: block only when price is more than about 5 % on the wrong side of the W50
+- **Weekly SMA 50 with 5 % tolerance** (website run 28 Dec 2026, 18 coins, range order + Supertrend): the best W50 rule
+  - kept trades: acceptance 4h +0.86 R (1D Supertrend exit) / +0.91 (Supertrend flip), retest 4h +0.79, retest 1h
+    +1.24, acceptance 1D +0.70; equal or better than the strict W50 side on every entry, with more trades
+  - the trades more than 5 % on the wrong side lose on every entry (acceptance 4h -0.75 R, 0 of 18 coins positive;
+    retests -0.4 .. -0.5)
+  - best combination: higher high + higher low + Supertrend + W50 (5 %): acceptance 4h +0.94 / +1.00, retest 1h
+    +1.36 / +1.42 (weaker on the 1D acceptance: +0.59)
+  - used in FL Auto Ranges v15+ (box colours, trade check, test trade F)
 
 **Not tested yet:** other assets, other lookbacks (`--lb`, `--cd-lb`), intraday signal filtered by the HTF trend.
 
