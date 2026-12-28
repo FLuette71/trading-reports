@@ -286,6 +286,17 @@ the next level + break-even + rest at 1.5 ATR, time stop only.
   - value area overlap helps the retests (4h +0.35 / +0.47) but hurts the acceptance entries (4h +0.22 / +0.10)
   - a Supertrend flip between the ranges (nearest or any old range) adds nothing; the 3D flip hurts
   - direct trades at the far edge: the 180-day limit changes little (most blocks are younger anyway)
+- **Two range steps in a row / higher high + higher low** (website run 28 Dec 2026, 18 coins, with Supertrend):
+  - two POC steps in a row cost about 35 % of the trades and do not improve the average (acceptance 4h +0.73 R vs +0.78
+    with one step, 1D Supertrend exit); no need to wait for a second step
+  - higher high + higher low (lower high + lower low for shorts) instead of the POC step: slightly better on 4h / 1h
+    (acceptance 4h +0.84, Supertrend flip +0.90, retest 1h +1.24), weaker on the 1D acceptance (+0.56 vs +0.67)
+- **SMA sides** (long only above, short only below; website run 28 Dec 2026, 18 coins, range order + Supertrend):
+  - only about 8-9 % of the trades break a rule, the Supertrend already filters most
+  - weekly SMA 50: useful; the trades against it are about 0 R (acceptance 4h -0.08, 1 of 13 coins positive); with
+    the rule acceptance 4h +0.86 R (1D Supertrend exit) vs +0.78
+  - daily SMA 200: removes some of the best trades (against it acceptance 4h +1.50 R, 1D +3.2 R on 35 trades): early
+    trend trades before price is back above the D200; weekly SMA 200 and all three together are slightly worse
 
 **Not tested yet:** other assets, other lookbacks (`--lb`, `--cd-lb`), intraday signal filtered by the HTF trend.
 
