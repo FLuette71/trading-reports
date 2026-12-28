@@ -279,6 +279,13 @@ the next level + break-even + rest at 1.5 ATR, time stop only.
   - big trend exits are needed, fixed 1R-5R targets are about 0
   - a Supertrend flip since the block mostly hurts; the higher trend agreeing helps at the far edge (4h +0.84, 1h +2.24,
     few trades)
+- **Overlap options for the countertrend breakouts** (website run 27 Dec 2026, 18 coins):
+  - old countertrend range at most 180 days old is the best single option: acceptance 4h +0.51 R (next old AVWAP) /
+    +0.61 (1D Supertrend), 10-11 of 18 coins; acceptance 1D +0.37 / +0.45 (11-12 coins); retest 1h +0.80 / +1.01
+  - overlap at least 30 % of the smaller range helps a little (acceptance 4h +0.49 / +0.44)
+  - value area overlap helps the retests (4h +0.35 / +0.47) but hurts the acceptance entries (4h +0.22 / +0.10)
+  - a Supertrend flip between the ranges (nearest or any old range) adds nothing; the 3D flip hurts
+  - direct trades at the far edge: the 180-day limit changes little (most blocks are younger anyway)
 
 **Not tested yet:** other assets, other lookbacks (`--lb`, `--cd-lb`), intraday signal filtered by the HTF trend.
 
