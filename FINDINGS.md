@@ -297,6 +297,13 @@ the next level + break-even + rest at 1.5 ATR, time stop only.
     the rule acceptance 4h +0.86 R (1D Supertrend exit) vs +0.78
   - daily SMA 200: removes some of the best trades (against it acceptance 4h +1.50 R, 1D +3.2 R on 35 trades): early
     trend trades before price is back above the D200; weekly SMA 200 and all three together are slightly worse
+- **Trades removed by the weekly SMA 50 rule** (breakdown, website run 28 Dec 2026, range order + Supertrend):
+  - mostly longs below the W50 (acceptance 4h: 92 of 132), i.e. rallies inside a bear market; 2023 alone 51 trades,
+    nearly all stopped out (-1 R); exception 2019 (BTC, start of the bull market, +3 R)
+  - distance matters: removed trades within 5 % of the W50 were good (acceptance 4h +0.99 R, retest 4h +2.5,
+    acceptance 1D +1.3), those 5-30 % away lost (-0.5 .. -1.0); price close to the W50 is often just crossing it
+  - removed shorts above the W50: mixed, few trades
+  - idea: block only when price is more than about 5 % on the wrong side of the W50
 
 **Not tested yet:** other assets, other lookbacks (`--lb`, `--cd-lb`), intraday signal filtered by the HTF trend.
 
