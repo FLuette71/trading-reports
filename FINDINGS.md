@@ -312,6 +312,22 @@ the next level + break-even + rest at 1.5 ATR, time stop only.
   - best combination: higher high + higher low + Supertrend + W50 (5 %): acceptance 4h +0.94 / +1.00, retest 1h
     +1.36 / +1.42 (weaker on the 1D acceptance: +0.59)
   - used in FL Auto Ranges v15+ (box colours, trade check, test trade F)
+- **BTC vs the other coins** (range order + Supertrend + W50 5 %, 1D Supertrend exit): BTC +3.2 R (acceptance 4h),
+  the 17 other coins pooled +0.48 (11 of 17 positive, median coin +0.39); weak: TAO, TIA, NEAR, SUI, AAVE, BONK
+- **Coin's own Supertrend as trend filter** (website run 28 Dec 2026, 18 coins, acceptance 4h, same setting both sides):
+  - BTC sweep settings (3D 21/3 long, W 10/5 short) +0.86 R remain the best; W 10/5 +0.80, 1D 10/3 +0.73, 3D +0.64
+  - faster settings do not fix the weak coins: TIA, AAVE, SUI negative with every setting; TAO, NEAR, BONK change sign
+    between settings (noise)
+  - own setting picked per coin in the first half, tested in the second half: +0.31 R vs +0.59 with the BTC settings over
+    the same period; per-coin picks do not hold up out of sample
+- **Early reversal** (website run 28 Dec 2026, 18 coins): entry against the range order (long while the range stepped
+  down) whose candle also opens and closes beyond the AVWAP from the previous range's extreme (its high for longs, its
+  low for shorts)
+  - alone: acceptance 4h +0.49 R (next old AVWAP) / +0.53 (1D Supertrend exit) vs +0.25 / +0.34 for all entries against
+    the range order
+  - + the coin's 1D Supertrend 10/3 agrees: acceptance 4h +0.74 / +0.67 (558 trades, 12-13 of 18 coins), acceptance 1D
+    +0.65 / +0.57, retest 1h +0.51 / +0.40; not driven by BTC (BTC +0.25), works on weak coins too (TIA +0.76, AAVE +1.23)
+  - + W50 (5 %) makes it worse (+0.23): reversals start on the wrong side of the W50
 
 **Not tested yet:** other assets, other lookbacks (`--lb`, `--cd-lb`), intraday signal filtered by the HTF trend.
 
