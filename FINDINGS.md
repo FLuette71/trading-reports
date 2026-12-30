@@ -377,6 +377,21 @@ the next level + break-even + rest at 1.5 ATR, time stop only.
   Acceptance 4h is best when it closes in NY rest (+1.15 R).
 - Candidate rule: skip 1h retests made in the first NY hour (or wait for one after 10:30 New York time).
 
+## Volume order blocks (website run 36, 30 Dec 2026)
+
+- Block = 4h reversal candle: 4h swing pivot 2/2, or the extreme of a direction-changing range. Volume spike = at
+  least 3x the median of the 20 4h candles before. Limit at the near edge on every touch (re-armed by a 4h close
+  outside), stop beyond the candle + 0.1 ATR, block ends on a 4h close through it. 18 coins pooled, no fees.
+- **The volume spike adds nothing.** 4h pivot longs, first touch: with spike +0.04 / +0.08 / +0.40 R (1R / 2R /
+  ST 1D, 1,848 trades), without spike -0.03 / -0.03 / **+0.55** (21,269). Shorts about 0 either way; later touches
+  with spike are negative for shorts (-0.10 at 1R).
+- **At direction-changing ranges the spike is clearly worse:** longs first touch with spike -0.32 to -0.40 R
+  (102 trades, 1-4 of 17 coins positive), without spike +0.56 at the ST 1D exit (167). Shorts at these blocks
+  lose everywhere (-0.2 to -0.7).
+- The positive ST 1D results of the long blocks are mostly the long drift of crypto (any long held with a trend
+  exit gains), not the block. Short targets (1R / 2R) are about 0: no reaction edge at the zone.
+- Reading: a volume spike at the turn is often a climax that gets revisited and broken, not a level that holds.
+
 ## Cycle DCA (FL BTC Cycle DCA)
 
 **Test asset:** BTC (Bitstamp BTCUSD daily, 2016 – Dec 2026) and ETH (Binance ETHUSDT from 2017) · **Tool:**
