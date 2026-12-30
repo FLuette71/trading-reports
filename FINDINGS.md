@@ -333,6 +333,19 @@ the next level + break-even + rest at 1.5 ATR, time stop only.
 
 ---
 
+## RSI at range starts (website run 33, 29 Dec 2026)
+
+- **BTC weekly RSI 14 at the range start:** ranges that started below 40 cluster in the bottom phases (2018-19,
+  Mar 2020, 2022-23, Nov 2025 - 2026), but their range low held for 180 days only 21 % of the time; below 30 there
+  are only 2 ranges (data from 2017). A low weekly RSI marks a bottom zone, not the bottom range.
+- **Divergence between consecutive ranges** (lower range low with a higher RSI at the start = bullish, higher range
+  high with a lower RSI = bearish; weekly RSI 14 / 7 and daily RSI 14): **no edge**. Pooled 18 coins, weekly RSI 14:
+  after a bullish divergence the next range stepped up 45 % (227 pairs) vs 48 % without; after a bearish divergence
+  it stepped down 48 % (251) vs 45 %. Weekly RSI 7 and daily RSI 14 look the same.
+- BTC alone: bullish weekly divergence 60 % up (30) vs 52 %, bearish 33 % down (36) vs 40 %, small and partly the
+  wrong way. Per coin the results flip from coin to coin with 5 - 30 pairs each, so it is noise; a shorter RSI does
+  not fix the fast-oscillating coins.
+
 ## Cycle DCA (FL BTC Cycle DCA)
 
 **Test asset:** BTC (Bitstamp BTCUSD daily, 2016 – Dec 2026) and ETH (Binance ETHUSDT from 2017) · **Tool:**
