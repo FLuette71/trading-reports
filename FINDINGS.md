@@ -346,6 +346,37 @@ the next level + break-even + rest at 1.5 ATR, time stop only.
   wrong way. Per coin the results flip from coin to coin with 5 - 30 pairs each, so it is noise; a shorter RSI does
   not fix the fast-oscillating coins.
 
+## Daily / weekly extreme passed (website run 34, 29 Dec 2026)
+
+- Extreme before the range start: highest high (longs) / lowest low (shorts) of the last 10 / 30 days (D10, D30),
+  4 / 12 weeks (W4, W12), or the latest unbroken daily / weekly 2/2 pivot. Acceptance passes it when it opens and
+  closes beyond it, a retest when it closes beyond it.
+- **Main setup (range order + Supertrend + W50 5 %) + passes D10**, exit ST 1D 10/3, 18 coins pooled:
+  retest 4h +0.79 -> **+1.18 R** (615 of 912 trades, 13/18 coins), not passed -0.03;
+  retest 1h +1.24 -> **+1.56** (1,188 of 1,834), not passed +0.65;
+  acceptance 4h +0.86 -> **+1.09** (997 of 1,453), not passed +0.35.
+- D30 is about the same as D10. The pivots and W12 give the highest averages (W pivot retest 1h +2.15) but with a
+  third of the trades and fewer positive coins (8-9/18): less robust. W4 adds the least.
+- With the 2R exit the gain is small (+0.1 to +0.17 vs +0.07 to +0.11): the extreme filter mainly helps the
+  runners, the trades that pass the old extreme trend further.
+
+## Range statistics by session (website run 35, 30 Dec 2026)
+
+- Sessions: Asia 00-07 UTC, London 07 UTC - NY open, NY first hour 9:30-10:30 New York time, NY rest 10:30-16:00
+  (Mon - Fri, with US daylight saving), Late NY close - 24 UTC. Signals counted in the session of the 30m candle with
+  the wick extreme (acceptance: the close). 18 coins pooled.
+- **Daily high / low:** against the random-walk share (arcsine law, first / last hours get most extremes by chance) the
+  **NY first hour makes 1.9x its share of daily highs and lows** (3.7 % vs 1.9 % expected, z +35), NY rest 1.28x,
+  London 1.00, Asia 1.03, Late 0.80. The turn at the NY open is real (part of it is higher NY volatility).
+- **Range level touches:** price turns 0.5 ATR away about equally often in every session (VAH / VAL ~35 %,
+  high / low ~40 %): the NY open does not make range levels hold better.
+- **SFPs at VAH / VAL (4h, opposite VA exit):** no clear session effect (best: 4h long in NY rest +0.20 R, t 2.0).
+- **Retest 1h, main setup, exit ST 1D 10/3:** wick in the **NY first hour -0.53 R** (107 trades, t -5.7) against
+  Asia +1.83, London +1.55, NY rest +0.89, Late +0.83. With 2R exit flat (+0.01): the runners fail, the retest at
+  the NY open is often the start of the reversal. Retest 4h shows no such effect (42 trades in that hour).
+  Acceptance 4h is best when it closes in NY rest (+1.15 R).
+- Candidate rule: skip 1h retests made in the first NY hour (or wait for one after 10:30 New York time).
+
 ## Cycle DCA (FL BTC Cycle DCA)
 
 **Test asset:** BTC (Bitstamp BTCUSD daily, 2016 – Dec 2026) and ETH (Binance ETHUSDT from 2017) · **Tool:**
