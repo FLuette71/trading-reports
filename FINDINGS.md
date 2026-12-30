@@ -392,6 +392,20 @@ the next level + break-even + rest at 1.5 ATR, time stop only.
   exit gains), not the block. Short targets (1R / 2R) are about 0: no reaction edge at the zone.
 - Reading: a volume spike at the turn is often a climax that gets revisited and broken, not a level that holds.
 
+## TAO with 8h ranges (website run 37, 30 Dec 2026)
+
+**Test asset:** TAO (Binance), ranges from 8h profiles instead of daily, SFP / retest / acceptance still on 1h and 4h ·
+**Tool:** range_retest.py --range-hours 8 · **Page:** retest, tab "TAO 8h ranges" · **Date:** 2026-12-30
+
+- About three times as many signals (retest 4h 74 → 212, retest 1h 151 → 411, acceptance 4h 100 → 354).
+- **All signals:** daily ranges lose with the Supertrend exits (−0.27 to −0.38 R); 8h ranges are about break-even
+  (retest 1h +0.28 R with ST 1D 10/3). 2R exits stay near zero either way.
+- **Trend setup (range order + ST + W50) stays negative** on 8h ranges (−0.42 to −0.59 R with ST exits). TAO stays
+  skipped for trend breakouts.
+- **Early reversal + coin ST 1D 10/3:** retest 4h +1.65 R (15 trades), retest 1h +1.37 R (28), acceptance 4h +0.24 R
+  (32) with the ST 1D 10/3 exit; on daily ranges the same filter lost −1.00 R (6–13 trades).
+- Small samples and overlapping trades (1h and 4h retests of the same range). A candidate for the early-reversal list,
+  not proven. Not tested on other coins.
 ## Cycle DCA (FL BTC Cycle DCA)
 
 **Test asset:** BTC (Bitstamp BTCUSD daily, 2016 – Dec 2026) and ETH (Binance ETHUSDT from 2017) · **Tool:**
