@@ -406,6 +406,30 @@ the next level + break-even + rest at 1.5 ATR, time stop only.
   (32) with the ST 1D 10/3 exit; on daily ranges the same filter lost −1.00 R (6–13 trades).
 - Small samples and overlapping trades (1h and 4h retests of the same range). A candidate for the early-reversal list,
   not proven. Not tested on other coins.
+## TAO, SUI, AVAX with 4h and 8h ranges (website run 38, 31 Dec 2026)
+
+**Test asset:** the three coins of the old skip list, ranges from 4h / 8h profiles, entries unchanged ·
+**Page:** retest, tabs "8h ranges" / "4h ranges" · **Exit:** ST 1D 10/3 · **Date:** 2026-12-31
+
+| Coin, ranges | Trend R4h / R1h / A4h | Early reversal R4h / R1h / A4h |
+|---|---|---|
+| TAO daily | −0.43 / −0.20 / −0.30 | −1.00 / −1.00 / −1.00 (6–13 trades) |
+| TAO 4h | −0.38 / −0.37 / −0.74 | −0.73 / −0.76 / +0.08 |
+| TAO 8h | −0.44 / −0.42 / −0.59 | **+1.65 / +1.37 / +0.24** (15 / 28 / 32) |
+| SUI daily | −0.09 / −0.43 / −0.61 | −0.00 / +1.01 / −0.23 |
+| SUI 4h | +0.38 / −0.02 / +0.01 | −1.00 / −1.00 / −1.00 |
+| SUI 8h | +0.21 / +0.67 / −0.13 | −0.70 / −0.80 / −0.74 |
+| AVAX daily | −0.60 / −0.41 / +0.10 | −1.00 / −0.61 / −0.74 |
+| AVAX 4h | −0.28 / −0.07 / +2.55 | +1.61 / +0.29 / +0.66 |
+| AVAX 8h | **+0.23 / +0.28 / +3.80** (43 / 89 / 76) | **+1.21 / +0.56 / +0.51** (36 / 66 / 72) |
+
+- **AVAX 8h** is the only variant positive in all six cells. The big acceptance values come from a few long trend
+  trades (the 2025–26 decline), so the median trade is much smaller.
+- **TAO 8h:** only the early reversal works; the trend setup loses with every range length.
+- **SUI:** no clear winner. 8h trend slightly positive, early reversal negative with 4h / 8h ranges.
+- 4h ranges are mostly worse than 8h (more ranges, more noise), except AVAX early reversal.
+- Many combinations tested (3 coins x 3 range lengths x 2 setups x 3 entries): some positive cells are luck.
+  All variants run in the open-trades report "on test".
 ## Cycle DCA (FL BTC Cycle DCA)
 
 **Test asset:** BTC (Bitstamp BTCUSD daily, 2016 – Dec 2026) and ETH (Binance ETHUSDT from 2017) · **Tool:**
